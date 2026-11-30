@@ -1,0 +1,1608 @@
+{
+  "id": "animal-behavior-exam-2-2026",
+  "name": "Animal Behavior — Exam 2",
+  "color": "sage",
+  "cards": [
+    {
+      "id": "animal-behavior-exam-2-2026-q001",
+      "frontText": "True or false: Pre-Darwinian views of animal natural history were usually anthropomorphic interpretations of animal behaviors.",
+      "backText": "True in the historical framing of the quiz.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q002",
+      "frontText": "True or false: Pre-Darwinian natural historians viewed animal actions as perfectly designed and thought nature could be used to learn about God.",
+      "backText": "True in the natural-theology tradition.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q003",
+      "frontText": "True or false: Morgan’s Canon says that because behaviors are complex, we should explain actions through interactions among multiple higher and lower cognitive abilities instead of simple abilities.",
+      "backText": "False. Morgan’s Canon favors a simpler cognitive explanation when it adequately accounts for the behavior.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q004",
+      "frontText": "True or false: Morgan’s Canon says we should avoid attributing a behavior to a higher cognitive ability if a lower-level ability can explain it.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q005",
+      "frontText": "True or false: Niko Tinbergen used field and laboratory experiments on herring gulls, oystercatchers, and sticklebacks to show supernormal stimulus responses.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q006",
+      "frontText": "True or false: Niko Tinbergen used field experiments to decode the honeybee waggle dance.",
+      "backText": "False. Karl von Frisch decoded the dance.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q007",
+      "frontText": "True or false: Darwin proposed that behaviors could be heritable traits that evolve through natural selection.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q008",
+      "frontText": "True or false: Darwin suggested that imperfections, including behavioral mistakes, pointed to a natural rather than divine origin of behavior.",
+      "backText": "True. Imperfection is consistent with the historical constraints of evolution.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q009",
+      "frontText": "True or false: Similar species occurring locally is an observable pattern that supports evolution.",
+      "backText": "True. Geographic clustering of related species is consistent with descent from common ancestors.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q010",
+      "frontText": "True or false: Patterns supporting evolution include closely related species being found around the globe and distantly related species independently converging in similar habitats.",
+      "backText": "Likely false as phrased. Convergence in similar habitats supports evolution. The biogeographic pattern paired with it in this quiz is that related species tend to cluster geographically.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q011",
+      "frontText": "True or false: Distantly related species can independently converge in form.",
+      "backText": "True. This is convergent evolution.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q012",
+      "frontText": "True or false: A behavioral trait must have a genetic basis to be heritable.",
+      "backText": "True in the quantitative-genetics sense. Heritability depends on genetic differences contributing to trait variation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q013",
+      "frontText": "True or false: Heritability means that genes for a trait are passed from parent to offspring.",
+      "backText": "Likely true as the quiz’s shorthand. Technically, heritability is the proportion of trait variation in a population attributable to genetic variation under particular conditions.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q014",
+      "frontText": "True or false: Microevolution is a change from one species into another over time.",
+      "backText": "False. Microevolution is change in allele frequencies within a population across generations. The formation of new species is speciation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q015",
+      "frontText": "True or false: Behavioral responses to environmental change are generally independent of physiological or morphological adaptations.",
+      "backText": "False. Behavior can alter exposure to environmental conditions and change selection on other traits.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q016",
+      "frontText": "True or false: Behavioral responses to environmental change can enhance the evolution of traits such as morphological changes associated with predator avoidance and habitat use.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q017",
+      "frontText": "True or false: The Bogert effect increases selection on physiology when animals behaviorally shield themselves from suboptimal conditions.",
+      "backText": "False. Behavioral buffering weakens selection on the buffered physiological traits.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-1",
+      "topic": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q018",
+      "frontText": "True or false: In the Punfish phylogeny, ancestor C was likely orange and had a sword.",
+      "backText": "Likely false. The sword is concentrated in the D branch, and the F branch and the outgroup lack it, favoring a swordless reconstruction for C.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q019",
+      "frontText": "True or false: In the fish phylogeny, external fertilization and female parental care are likely convergent traits within clade A.",
+      "backText": "False. External fertilization appears ancestral. The female-care pattern can be assessed separately.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q020",
+      "frontText": "True or false: In the Punfish phylogeny, being orange is likely a synapomorphy of clade A.",
+      "backText": "Likely false. Orange or similar coloration appears outside clade A, so it does not clearly distinguish A as a shared derived trait.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q021",
+      "frontText": "True or false: In the Punfish phylogeny, ancestor A was likely orange and had a black tail stripe.",
+      "backText": "Uncertain. The basal branch and outgroup differ in stripe state, and alternative ancestral reconstructions are plausible. The video selection is False.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q022",
+      "frontText": "True or false: Among fish species in clade A, swords or spotting likely evolved as honest signals of male parental care.",
+      "backText": "Plausible hypothesis. Some ornaments and male care co-occur in the figure. Confirming an honest signal would require independent evidence linking the ornament to reliable differences in care. The video selection is True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q023",
+      "frontText": "True or false: A hypothesis consistent with the evolution of monogamy in other animals is that monogamy in clade A evolved in response to a need for biparental care.",
+      "backText": "True as a hypothesis. In the figure, monogamy and biparental care commonly co-occur.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q024",
+      "frontText": "True or false: A courtship dance, enlarged pectoral fins, and a tail fan are likely part of a convergent phenotypic syndrome in Punfish clade A.",
+      "backText": "Uncertain from the figure’s small trait labels. The video selection is True. Verify that the full combination evolved independently on separate branches.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q025",
+      "frontText": "True or false: In the mammal phylogeny, ancestor E was likely solitary.",
+      "backText": "True. The colonial species cluster in a descendant branch, while solitary species occur around it.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q026",
+      "frontText": "True or false: In the frog phylogeny, a bark call is likely a plesiomorphy of clades A and F.",
+      "backText": "Likely true. Bark calls occur in basal branches, consistent with inheritance of an ancestral call.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q027",
+      "frontText": "True or false: In the fish phylogeny, external fertilization and the absence of parental care are likely plesiomorphies of clade A.",
+      "backText": "True. The outgroup and early branches support these as ancestral states.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q028",
+      "frontText": "True or false: In the tree-frog phylogeny, trilling is a convergent trait among tree frogs in clade A.",
+      "backText": "False. The trill calls cluster on one branch, supporting shared inheritance.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q029",
+      "frontText": "True or false: In the fish phylogeny, ancestor A males likely had spots but no swords.",
+      "backText": "Likely false. The outgroup lacks spots and swords, and spots occur in separate descendant branches.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q030",
+      "frontText": "True or false: In the fish phylogeny, male spotting is likely a synapomorphy of clades D and F.",
+      "backText": "Likely false. Spotting clusters in subgroups within D and F, while other branches within those clades lack it.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q031",
+      "frontText": "True or false: In the tree-frog phylogeny, using forest habitat is a convergent trait among tree frogs in clade A.",
+      "backText": "Likely true under the quiz’s interpretation. Forest use appears in separate parts of the tree, including a forest species surrounded by open-habitat relatives.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q032",
+      "frontText": "True or false: In the fish phylogeny, external fertilization and female parental care are likely synapomorphies of clade A.",
+      "backText": "False. External fertilization also occurs outside clade A, and female care occurs only in some descendant branches.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-2",
+      "topic": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q033",
+      "frontText": "Is understanding how learning changes an animal’s behavior a proximate or ultimate explanation?",
+      "backText": "Proximate. Learning is part of how the behavior develops.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q034",
+      "frontText": "Is understanding how a behavior changes over an animal’s lifetime a proximate or ultimate explanation?",
+      "backText": "Proximate. It asks about ontogeny, the development of a trait during an individual’s lifetime.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q035",
+      "frontText": "Is understanding how a behavior affects reproductive success a proximate or ultimate explanation?",
+      "backText": "Ultimate. It addresses the behavior’s adaptive function.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q036",
+      "frontText": "Is understanding ancestral patterns of an organism’s behavior a proximate or ultimate explanation?",
+      "backText": "Ultimate. It addresses the behavior’s evolutionary history.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q037",
+      "frontText": "True or false: A fixed action pattern is a sequence of innate, stereotyped behaviors that is carried to completion once initiated.",
+      "backText": "True under the classical definition.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q038",
+      "frontText": "True or false: A fixed action pattern is an innate, stereotyped sequence released when a sign stimulus and appropriate motivational state activate an innate releasing mechanism.",
+      "backText": "True under the classical model.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q039",
+      "frontText": "True or false: A sequence of innate behaviors stimulated by an innate releasing mechanism defines a fixed action pattern.",
+      "backText": "Likely false as a complete definition. It omits the stereotyped sequence and its tendency to run to completion.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q040",
+      "frontText": "True or false: A fixed action pattern is an innate sequence that varies from time to time but is always carried to completion.",
+      "backText": "False. Stereotypy is a defining feature of the classical concept.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q041",
+      "frontText": "True or false: Biorhythms can regulate animals’ sensory responses to stimuli.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q042",
+      "frontText": "True or false: Biorhythms are an ultimate mechanism controlling behavior.",
+      "backText": "False. Biological rhythms are proximate mechanisms.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q043",
+      "frontText": "True or false: Biorhythms contribute to the ability of simple neural systems to create complex behaviors.",
+      "backText": "True. Timing can coordinate several processes into a more complex pattern.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q044",
+      "frontText": "True or false: Associative learning can help animals learn to recognize predators or food resources.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q045",
+      "frontText": "True or false: In stimulus–stimulus learning, an animal learns an association by pairing a novel conditioned stimulus with an unconditioned stimulus.",
+      "backText": "True. This is classical conditioning.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q046",
+      "frontText": "True or false: Animal culture can subdivide populations into groups with distinct behavioral differences.",
+      "backText": "True. Socially learned traditions can differ among groups.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q047",
+      "frontText": "True or false: Copying behavior from peers is vertical transmission.",
+      "backText": "False. Peer-to-peer transmission is horizontal. Vertical transmission is from parent to offspring.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q048",
+      "frontText": "True or false: Animal culture can impede adaptive responses to environmental change through vertical or oblique transmission.",
+      "backText": "True. Social learning can preserve outdated behavior when conditions change.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q049",
+      "frontText": "True or false: Animal culture includes vertical transmission of learned behaviors from parents to offspring.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q050",
+      "frontText": "True or false: A potential adaptive benefit of social play is learning to manipulate objects in one’s environment.",
+      "backText": "Likely false in the quiz’s classification. Learning to manipulate objects is the standard example of object play.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q051",
+      "frontText": "True or false: Object play can contribute to cognitive development and teach animals to manipulate aspects of their environment.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q052",
+      "frontText": "True or false: Developing improvisational movements is a potential benefit of social play.",
+      "backText": "True. Play can let animals practice flexible responses to unexpected situations.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q053",
+      "frontText": "True or false: Animal play can contribute to social learning and teaching within animal cultures.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q054",
+      "frontText": "True or false: Animal play is common among vertebrates, suggesting it has few costs.",
+      "backText": "False. Play can cost energy and time and increase injury or exposure risk.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-3",
+      "topic": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q055",
+      "frontText": "True or false: The more closely related a species is to humans, the less likely anthropomorphism is to bias our understanding of it.",
+      "backText": "Likely true in the course’s comparative framing. Shared ancestry can make human analogies more informative, although each inference still requires evidence.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q056",
+      "frontText": "True or false: Anthropodenial is the a priori rejection of human-like traits in other animals or other animal-like traits in humans.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q057",
+      "frontText": "True or false: The more closely related a species is to humans, the more likely anthropomorphism is to incorrectly bias our understanding of it.",
+      "backText": "Likely false in the course’s comparative framing. Related species may actually share some of the traits used in the comparison.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q058",
+      "frontText": "True or false: The more closely related two species are, the more similar their umwelten are likely to be.",
+      "backText": "Generally true as a tendency. Ecology and sensory specialization can produce exceptions.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q059",
+      "frontText": "True or false: Knowing the differences between animals’ sensory systems makes it easy for humans to imagine how other species perceive their environment.",
+      "backText": "False. Knowing what another animal detects gives only partial insight into its sensory experience.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q060",
+      "frontText": "True or false: Sensory biases likely evolve where a sensory modality has a high information-to-noise ratio.",
+      "backText": "Likely true in this framing. Reliable cues can favor sensitivity to those cues.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q061",
+      "frontText": "True or false: Sensory biases likely evolve because the sensory modality has a low information-to-noise ratio.",
+      "backText": "Likely false as stated. A high ratio makes cues more reliably informative.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q062",
+      "frontText": "True or false: Sensory biases may evolve because animals can filter out certain forms of noise.",
+      "backText": "True. Filtering can improve detection of relevant cues.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q063",
+      "frontText": "True or false: Noise pollution can negatively affect animals through disorientation or stress.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q064",
+      "frontText": "True or false: Noise pollution can negatively affect animals by masking or mimicking natural stimuli.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q065",
+      "frontText": "True or false: Evolutionary traps are often short-lived or easily managed because animals can learn to ignore the cue or avoid the harmful resource.",
+      "backText": "False. A once-reliable cue can continue to elicit a maladaptive response, and learning may fail to resolve the trap.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q066",
+      "frontText": "True or false: Evolutionary traps are frequently caused by a recent mismatch between an environmental cue and actual environmental conditions.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q067",
+      "frontText": "True or false: An evolutionary trap is any maladaptive behavior caused by a recent environmental change, and ecological traps are included.",
+      "backText": "False as written. Ecological traps are a subset, but an evolutionary trap specifically involves a formerly adaptive preference or response becoming maladaptive after change.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-4",
+      "topic": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q068",
+      "frontText": "True or false: The ideal free distribution predicts animals occupy the most resource-rich patches disproportionately to resource availability.",
+      "backText": "False. The simple model predicts that the share of animals matches the share of available resources.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q069",
+      "frontText": "True or false: The ideal free distribution predicts animals distribute among patches in proportion to resource availability.",
+      "backText": "True in the simple equal-competitor model.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q070",
+      "frontText": "True or false: Under ideal free distribution, any animal switching patches at equilibrium would have reduced fitness.",
+      "backText": "True in the standard finite patch model, where a switch adds crowding in the destination patch. The general equilibrium result is that switching cannot improve the animal’s payoff.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q071",
+      "frontText": "True or false: The ideal free distribution assumes individuals cannot move freely between patches because of territorial individuals.",
+      "backText": "False. Free access is an assumption of the model. Territorial exclusion is associated with ideal despotic distribution.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q072",
+      "frontText": "True or false: A serotonin buildup that increases feeding and energy stores is an ultimate explanation for long-distance migration.",
+      "backText": "False. A hormonal or neurochemical trigger is a proximate explanation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q073",
+      "frontText": "True or false: The need to move locally among complementary habitats to breed, grow, and survive explains the evolution of long-distance migration.",
+      "backText": "False as phrased. The need describes local movement among habitats.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q074",
+      "frontText": "True or false: Higher success at raising offspring by exploiting seasonal booms in temperate-zone food can be an ultimate cause of long-distance migration.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q075",
+      "frontText": "True or false: Territorial behavior is favored when a resource is uniformly distributed throughout the environment.",
+      "backText": "Generally false in the resource-defense model. Territoriality is favored when a resource is economically defendable.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q076",
+      "frontText": "True or false: Territorial defense costs time and energy that could go toward other activities.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q077",
+      "frontText": "True or false: Territorial behavior is favored whenever a resource is extremely limited.",
+      "backText": "False as a general rule. Territory defense is favored when the benefits exceed the cost and sufficient resources can be defended.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q078",
+      "frontText": "True or false: Territorial behavior is favored when a resource is clumped in the environment.",
+      "backText": "Generally true when those clumps can be defended economically.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q079",
+      "frontText": "True or false: Dispersal can be adaptive because it reduces inbreeding.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q080",
+      "frontText": "True or false: Dispersal can introduce culturally inherited behaviors such as bird songs into a population.",
+      "backText": "True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q081",
+      "frontText": "True or false: Dispersal is more common among subadults than among adults or very young offspring.",
+      "backText": "Generally true for natal dispersal, which commonly occurs after independence and before first breeding.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q082",
+      "frontText": "True or false: Dispersal can be a response to Allee effects.",
+      "backText": "True. Moving to an occupied patch can improve access to mates or social benefits when local density is too low.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-5",
+      "topic": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q083",
+      "frontText": "True or false: The observation points suggest Male #1 exhibits nomadic behavior.",
+      "backText": "Needs the observation map. The video selection is False. Look for recurring use of a home range versus irregular movements without a fixed range.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q084",
+      "frontText": "True or false: The blue polygon correctly depicts Male #1’s 73% core MCH range.",
+      "backText": "Needs the map and points used for the core range. The video selection is True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q085",
+      "frontText": "True or false: The observation points suggest Male #1 has complementary habitat requirements.",
+      "backText": "Needs the habitat and observation map. The video selection is True. Look for repeated use of different habitats for distinct needs.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q086",
+      "frontText": "True or false: The 100% minimum convex polygons (MCPs) for all six animals suggest this species is territorial.",
+      "backText": "Needs the map. The video selection is True. Little overlap is consistent with territoriality, while evidence of defense would strengthen the inference.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q087",
+      "frontText": "True or false: The 100% MCPs for all six animals suggest this species is polygynous.",
+      "backText": "Needs the map. The video selection is False. One male’s range overlapping several female ranges could support the hypothesis, and mating records would provide stronger evidence.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q088",
+      "frontText": "True or false: The optimal diet in this habitat consists only of clams and limpets.",
+      "backText": "Needs the prey data. The video selection is True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q089",
+      "frontText": "True or false: Eating only polychaetes is one potential optimal diet.",
+      "backText": "Needs the prey data. The video selection is True. In the standard prey-choice model, a one-prey diet must start with the most profitable prey.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q090",
+      "frontText": "True or false: Eating only crabs is one potential optimal diet.",
+      "backText": "Needs the prey data. The video selection is True. Check whether crabs have the highest energy per unit of handling time.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q091",
+      "frontText": "True or false: The optimal toad diet in this habitat consists only of spiders.",
+      "backText": "Needs the toad prey data. The video selection is False.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q092",
+      "frontText": "True or false: The optimal toad diet in this habitat consists only of spiders, beetles, and ants.",
+      "backText": "Needs the toad prey data. The video selection is True. Compare the energy intake rate of that diet with narrower or broader diets.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q093",
+      "frontText": "True or false: Eating only spiders and beetles is one potential optimal toad diet.",
+      "backText": "Needs the toad prey data. The video selection is True. Those prey must be the top two by profitability for this to be a candidate under the standard model.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q094",
+      "frontText": "True or false: The optimal warbler diet in this habitat consists only of spiders.",
+      "backText": "Needs the warbler prey data. The video selection is False.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q095",
+      "frontText": "True or false: The optimal warbler diet in this habitat consists only of spiders, pelios, loopers, and hornworms.",
+      "backText": "Needs the warbler prey data. The video selection is False.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q096",
+      "frontText": "True or false: Eating only millipedes is one potential optimal warbler diet.",
+      "backText": "Needs the warbler prey data. The video selection is True. Check whether millipedes are the most profitable prey.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q097",
+      "frontText": "True or false: Eating only pelios is one potential optimal warbler diet.",
+      "backText": "Needs the warbler prey data. The video selection is True. Check whether pelios are the most profitable prey.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q098",
+      "frontText": "True or false: You would predict that specialist bees will forage only on white flowers or only on yellow flowers.",
+      "backText": "Depends on how the exercise defines a specialist. True if it means exclusive use of one of the two flower types. A strong preference alone allows occasional visits to the other type. The video selection is False.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q099",
+      "frontText": "True or false: The difference between the model and field results suggests yellow flowers were harder to find than their abundance would predict.",
+      "backText": "Needs the model output and field observations. The video selection is True. Compare observed visits with visits predicted from flower availability.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q100",
+      "frontText": "True or false: Increasing yellow-flower availability increased generalist bee calorie intake, which means it increased generalist bee fitness.",
+      "backText": "Uncertain without the exercise’s data and assumptions. Increased caloric intake can support fitness, while a fitness increase requires evidence on survival or reproduction or an explicit model treating calories as a proxy. The video selection is True.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q101",
+      "frontText": "True or false: Hunger is usually a proximate mechanism controlling animals’ risky foraging behavior.",
+      "backText": "Likely true in the energy-budget example. An animal’s immediate energy state can affect its willingness to choose a riskier food source. The mechanism varies across contexts.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q102",
+      "frontText": "True or false: Risk-sensitive foraging accounts for variation in foraging success when deciding whether to forage in a patch.",
+      "backText": "True. It considers the variability of returns as well as the average return.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q103",
+      "frontText": "True or false: Risk-sensitive foraging theory often predicts that adult males are more likely to forage in risky ways.",
+      "backText": "False as a general prediction. Choice depends on energy needs, expected returns and their variability, plus factors specific to the species or situation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-6",
+      "topic": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q104",
+      "frontText": "True or false: Female quail are more likely to be monogamous than males.",
+      "backText": "Needs the quail study or mating data. The video selection is False. Compare the proportion of individuals with one mate for each sex.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q105",
+      "frontText": "True or false: Low energetic investment in gametes means males will not be monogamous.",
+      "backText": "False. Mating opportunities, ecology, and the benefits of parental care can favor male monogamy.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q106",
+      "frontText": "True or false: Heterogametic sex is based on the theory that small gametes are better for fertilization and large gametes are better for stable embryo development.",
+      "backText": "False as written. Gamete-size differences are anisogamy. A heterogametic sex produces gametes with different sex-chromosome types, such as X and Y.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q107",
+      "frontText": "True or false: Based on the number of matings, sexual selection is stronger among male quail than female quail.",
+      "backText": "Needs the quail data. The video selection is False. Compare how much mating success varies in each sex and how it relates to reproductive success.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q108",
+      "frontText": "True or false: Mating with multiple males can be adaptive for females because it may increase the probability of a genetically compatible sire.",
+      "backText": "True. Genetic compatibility is a possible benefit of polyandry.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q109",
+      "frontText": "True or false: Lek behavior may evolve because it makes it easier for females to choose among potential mates.",
+      "backText": "True. This is a plausible hypothesis for lek formation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q110",
+      "frontText": "True or false: Lek behavior is more likely to evolve when one sex is widely dispersed but regularly visits particular locations where the other sex can gather.",
+      "backText": "True under the hotspot hypothesis.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q111",
+      "frontText": "True or false: Crow F should share a meal with Crow D.",
+      "backText": "Needs the crow exercise’s table or pedigree and the sharing rule. The video shows no selection.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q112",
+      "frontText": "True or false: Crow J should share a meal with Crow H.",
+      "backText": "Needs the crow exercise’s table or pedigree and the sharing rule. The video shows no selection.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q113",
+      "frontText": "True or false: Crow A should share a meal with Crow C.",
+      "backText": "Needs the crow exercise’s table or pedigree and the sharing rule. The video shows no selection.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q114",
+      "frontText": "True or false: Crow D should share a meal with Crow H.",
+      "backText": "Needs the crow exercise’s table or pedigree and the sharing rule. The video shows no selection.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q115",
+      "frontText": "True or false: Crow D should share a meal with Crow F.",
+      "backText": "Needs the crow exercise’s table or pedigree and the sharing rule. The video shows no selection.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q116",
+      "frontText": "True or false: Male guppy predator inspection is a proximate example of by-product mutualism because cooperative inspectors survive better than males that do not inspect.",
+      "backText": "Likely false as worded. Increased survival is a fitness consequence. By-product mutualism is a possible explanation if each fish gains an immediate benefit from inspecting alongside the other.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q117",
+      "frontText": "True or false: Male guppy predator inspection may be an example of cooperation evolved via reciprocity.",
+      "backText": "True as a hypothesis. By-product mutualism is also a plausible explanation.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q118",
+      "frontText": "True or false: Stable, predictable differences among male guppies in predator inspection suggest this behavior is a component of guppy personality.",
+      "backText": "True. Repeatable differences among individuals are a criterion for animal personality.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q119",
+      "frontText": "True or false: All bat pairs with a relatedness coefficient of 0.25 are grandmothers and granddaughters.",
+      "backText": "False. Half-siblings and aunt–niece pairs can also have expected relatedness of 0.25.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q120",
+      "frontText": "True or false: All bat pairs with a relatedness coefficient of 0.5 are sisters.",
+      "backText": "False. Mothers and daughters also have expected relatedness of 0.5.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q121",
+      "frontText": "True or false: Reciprocity is likely the primary explanation for the evolution of blood sharing in vampire bats.",
+      "backText": "Uncertain as stated. Reciprocal help strongly predicts donations, and kinship also matters. The evidence supports a role for reciprocity in sustaining sharing. The original evolution of the behavior may have involved maternal care.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-7",
+      "topic": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q122",
+      "frontText": "What is your working definition of learning?",
+      "backText": "A relatively lasting change in behavior or the capacity to behave that results from experience.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q123",
+      "frontText": "What is stimulus–stimulus learning?",
+      "backText": "Learning that one stimulus predicts another. For example, a tone comes to predict food after repeated pairings.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q124",
+      "frontText": "What is shyness?",
+      "backText": "A consistent tendency to avoid or respond cautiously to risk, especially in situations where other individuals may approach.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q125",
+      "frontText": "What is sensitization?",
+      "backText": "An increase in responsiveness following exposure to a strong or repeated stimulus. It is a form of nonassociative learning.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q126",
+      "frontText": "What is an Allee effect?",
+      "backText": "A decline in an individual’s fitness or in per-capita population growth at low population size or density. Difficulty finding mates is one example.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q127",
+      "frontText": "What is a reflex?",
+      "backText": "A rapid, involuntary, relatively stereotyped response to a specific stimulus.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q128",
+      "frontText": "What is boldness?",
+      "backText": "A consistent tendency to approach, explore, or take action in risky situations.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q129",
+      "frontText": "What is boldness?",
+      "backText": "A consistent tendency to approach, explore, or take action in risky situations.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q130",
+      "frontText": "What is operant conditioning?",
+      "backText": "Learning an association between a behavior and its consequence. Reinforcement increases the behavior’s future frequency, while punishment decreases it.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q131",
+      "frontText": "What is a personality type?",
+      "backText": "A characteristic pattern of behavioral tendencies that is relatively consistent for an individual over time or across situations.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q132",
+      "frontText": "What is classical conditioning?",
+      "backText": "Associative learning in which a previously neutral stimulus comes to elicit a conditioned response after it predicts an unconditioned stimulus.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q133",
+      "frontText": "What is a proactive coping style?",
+      "backText": "A consistent tendency to actively confront or try to control a stressor, often with fast action and reliance on established routines.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q134",
+      "frontText": "What is developmental homeostasis?",
+      "backText": "The ability to produce a relatively stable developmental outcome despite genetic or environmental disturbances.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q135",
+      "frontText": "What is a proactive coping style?",
+      "backText": "A consistent tendency to actively confront or try to control a stressor, often with fast action and reliance on established routines.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q136",
+      "frontText": "What is a reactive coping style?",
+      "backText": "A consistent tendency to respond cautiously to stressors, often by waiting, withdrawing, or adjusting flexibly as conditions change.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q137",
+      "frontText": "What is chase-away selection?",
+      "backText": "A sexual conflict model in which an exaggerated display or mating trait exploits a receiver’s response, favoring resistance in receivers and further escalation in signalers.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q138",
+      "frontText": "What is sensory noise?",
+      "backText": "Irrelevant variation or background stimulation that makes a meaningful cue harder to detect or interpret. It can originate in the environment or within the sensory system.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q139",
+      "frontText": "What is sensory exploitation?",
+      "backText": "The evolution of a signal that takes advantage of a pre-existing sensory bias or response in the receiver.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q140",
+      "frontText": "What is an honest signal?",
+      "backText": "A signal that reliably conveys information about the sender or its state, such as condition, size, or willingness to fight.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q141",
+      "frontText": "What is migratory culling?",
+      "backText": "The loss of infected individuals during migration when infection reduces their ability to survive or complete the journey. This can lower infection prevalence among migrants that arrive.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q142",
+      "frontText": "What is an umwelt?",
+      "backText": "The part of the world an organism can detect and interpret through its own sensory abilities. A bat and a human can inhabit the same place and experience different umwelten.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q143",
+      "frontText": "What is developmental homeostasis?",
+      "backText": "The ability to produce a relatively stable developmental outcome despite genetic or environmental disturbances.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q144",
+      "frontText": "What is anthropodenial?",
+      "backText": "The a priori rejection of meaningful similarities between humans and other animals, such as ruling out a human-like trait in another species before evaluating the evidence.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q145",
+      "frontText": "What is a phenotypic syndrome?",
+      "backText": "A set of observable traits that covary across individuals, populations, or species. A syndrome can include behavioral, physiological, and morphological traits.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q146",
+      "frontText": "What is migratory escape?",
+      "backText": "A reduction in infection risk when migrating animals leave locations where parasites or infections have accumulated, or move to places with lower transmission.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q147",
+      "frontText": "What is phenotypic plasticity?",
+      "backText": "The capacity of the same genotype to produce different phenotypes in different environments.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q148",
+      "frontText": "What is an animal personality type?",
+      "backText": "A characteristic pattern of behavioral tendencies that is repeatable over time or across situations, such as persistent boldness or shyness.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q149",
+      "frontText": "What is parental investment?",
+      "backText": "Time, energy, or other resources devoted to an offspring that increase its chance of survival or reproduction at a cost to the parent’s ability to invest in other offspring.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q150",
+      "frontText": "What is stimulus–reinforcement learning?",
+      "backText": "Learning in which the consequence of an action changes how likely that action is to occur again. Reinforcement increases its future frequency. This is a form of operant learning.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q151",
+      "frontText": "What is a coalition?",
+      "backText": "Two or more individuals acting together against another individual or group, often in an aggressive or competitive interaction.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q152",
+      "frontText": "What is a supernormal stimulus?",
+      "backText": "An exaggerated version of a naturally relevant cue that elicits a stronger response than the natural cue.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q153",
+      "frontText": "What is sensory noise?",
+      "backText": "Irrelevant variation or background stimulation that makes a meaningful cue harder to detect or interpret. It can originate in the environment or within the sensory system.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q154",
+      "frontText": "What is animal culture?",
+      "backText": "Group-typical behavior or information acquired through social learning and transmitted within the group or across generations.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q155",
+      "frontText": "What is a behavioral syndrome?",
+      "backText": "A set of behavioral tendencies that are correlated across individuals and across contexts or situations. For example, individuals that are bolder may also be more aggressive.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q156",
+      "frontText": "What is reciprocal altruism?",
+      "backText": "Helping another individual at an immediate cost to oneself, with a potential future benefit when the recipient returns the help.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q157",
+      "frontText": "What is desensitization?",
+      "backText": "A reduction in responsiveness or sensitivity after repeated or prolonged exposure to a stimulus. In behavioral contexts it may describe a reduced emotional response after repeated controlled exposure.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q158",
+      "frontText": "What is a pace-of-life syndrome?",
+      "backText": "A pattern of covariation among behavior, physiology, and life-history traits along a fast–slow continuum, such as faster growth and earlier reproduction occurring together with particular behavioral tendencies.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q159",
+      "frontText": "What is desensitization?",
+      "backText": "A reduction in responsiveness or sensitivity after repeated or prolonged exposure to a stimulus.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q160",
+      "frontText": "What is anthropogenic noise?",
+      "backText": "Human-generated sound, such as traffic, construction, or boat noise, that adds to the acoustic environment.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q161",
+      "frontText": "What is sensory exploitation?",
+      "backText": "The evolution of a signal that takes advantage of a pre-existing sensory bias or response in the receiver.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q162",
+      "frontText": "What is sexual selection?",
+      "backText": "Selection caused by differences in success at obtaining mates or fertilizations, such as through mate choice or competition for mating opportunities.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q163",
+      "frontText": "What is an instinct?",
+      "backText": "An inherited behavioral tendency that develops without having to learn the basic behavior.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q164",
+      "frontText": "What are complementary habitats?",
+      "backText": "Different habitats that supply distinct resources or conditions an animal needs, requiring it to use more than one habitat. For example, one patch provides breeding sites and another provides food.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q165",
+      "frontText": "What is cooperation?",
+      "backText": "Behavior in which individuals act together or help one another in a way that benefits at least one social partner.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q166",
+      "frontText": "What is phenotypic plasticity?",
+      "backText": "The capacity of the same genotype to produce different phenotypes in different environments.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q167",
+      "frontText": "What is shyness?",
+      "backText": "A consistent tendency to avoid or respond cautiously to risk.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q168",
+      "frontText": "What is collective behavior?",
+      "backText": "A coordinated group-level pattern that emerges from interactions among individuals, as in a flock turning together.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q169",
+      "frontText": "What is habituation?",
+      "backText": "A decline in behavioral response to a repeatedly presented stimulus due to learning. Sensory adaptation and fatigue can also reduce responses through different mechanisms.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q170",
+      "frontText": "What is play?",
+      "backText": "Voluntary, repeated, often variable behavior that is modified from its serious form and has no obvious immediate practical function in the context where it occurs.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q171",
+      "frontText": "What is a reactive coping style?",
+      "backText": "A consistent tendency to respond cautiously to stressors, often by waiting, withdrawing, or adjusting flexibly as conditions change.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q172",
+      "frontText": "What is operant conditioning?",
+      "backText": "Learning an association between a behavior and its consequence. Reinforcement increases the behavior’s future frequency, while punishment decreases it.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q173",
+      "frontText": "What is conspecific cueing?",
+      "backText": "Using the presence or behavior of members of one’s own species as information, for example choosing a habitat because other individuals of the same species are there.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-q174",
+      "frontText": "What is inclusive fitness?",
+      "backText": "An individual’s direct contribution through its own reproduction plus its effects on relatives’ reproduction, weighted by their genetic relatedness to the individual.",
+      "frontImage": "",
+      "backImage": "",
+      "sectionId": "animal-behavior-exam-2-2026-section-8",
+      "topic": "Working definitions"
+    }
+  ],
+  "sections": [
+    {
+      "id": "animal-behavior-exam-2-2026-section-1",
+      "name": "History and evolution of animal behavior"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-2",
+      "name": "Reading phylogenies"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-3",
+      "name": "Proximate causes, learning, and culture"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-4",
+      "name": "Sensory ecology and evolutionary traps"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-5",
+      "name": "Habitat use, migration, and dispersal"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-6",
+      "name": "Home ranges and foraging"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-7",
+      "name": "Mating, cooperation, and relatedness"
+    },
+    {
+      "id": "animal-behavior-exam-2-2026-section-8",
+      "name": "Working definitions"
+    }
+  ],
+  "sectionSchemaVersion": 1
+}

@@ -369,13 +369,13 @@ test("one-time portfolio installation preserves existing edits, ratings, assignm
     const twice = withStudySets(installed);
     const removed = { ...installed, sets: installed.sets.filter((set) => set.id !== deck.id) };
     return { preserved, originalUnchanged: JSON.stringify(original) === untouched,
-      active: installed.activeSetId, count: twice.sets.length,
+      active: installed.activeSetId, count: twice.sets.filter((set) => set.id === deck.id).length,
       removedStaysRemoved: !withStudySets(removed).sets.some((set) => set.id === deck.id),
       edit: edited.sets[0].cards[1], rating: edited.sets[0].progress[existing.cards[1].id],
       editedCount: edited.sets[0].cards.length };
   }, deck);
   expect(result).toMatchObject({ preserved: true, originalUnchanged: true, active: "personal",
-    count: 2, removedStaysRemoved: true, rating: "green", editedCount: 45 });
+    count: 1, removedStaysRemoved: true, rating: "green", editedCount: 45 });
   expect(result.edit.backText).toBe("My own explanation");
   expect(result.edit.sectionId).toBe("");
 });
