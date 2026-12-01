@@ -33,7 +33,8 @@ test("ordered study finishes each section, then unsectioned cards, using only th
   await expect(page.locator(".pile-tabs button")).toHaveCount(3);
   await expect(page.getByRole("button", { name: /To practice/ })).toHaveCount(0);
   await page.getByText("Section progress", { exact: true }).click();
-  await expect(page.locator(".section-progress-list")).toContainText("Locked");
+  await expect(page.locator(".section-progress-list")).not.toContainText("Locked");
+  await expect(page.getByRole("button", { name: "Study section: Events", exact: true })).toBeEnabled();
   await page.getByRole("button", { name: "Start studying", exact: true }).click();
   await expect(page.locator(".flashcard")).toContainText("Android one");
   await rate(page, "yellow");
@@ -163,4 +164,102 @@ test("sync preserves concurrent section edits and resets every remote rating", a
   expect(result.beforeReset.a1).toBe("green");
   expect(result.beforeReset.b1).toBe("yellow");
   expect(Object.values(result.afterReset)).toEqual(["red", "red", "red", "red"]);
+});
+
+test("jump to a later section, finish its colors, and return to all sections without changing earlier cards", async ({ page }, testInfo) => {
+  await open(page);
+  await page.getByLabel("Study section", { exact: true }).selectOption("section:b");
+  await expect(page.locator(".flashcard")).toContainText("Event one");
+  await expect(page.locator(".study-section-context > strong")).toContainText("Events");
+  await expect(page.locator(".pile-tabs").getByRole("button", { name: "Still learning 1", exact: true })).toBeVisible();
+  expect(await progress(page)).toEqual(fixture.sets[0].progress);
+  await page.screenshot({ path: `test-results/section-picker-${testInfo.project.name}.png`, fullPage: true });
+  await rate(page, "yellow");
+  await expect(page.locator(".flashcard")).toContainText("Event one");
+  await page.getByRole("button", { name: "Reveal answer" }).click();
+  await expect(page.locator(".rating-button.red")).toBeDisabled();
+  await page.locator(".rating-button.green").click();
+  await expect(page.getByRole("heading", { name: "Section complete.", exact: true })).toBeVisible();
+  expect(await progress(page)).toEqual({ ...fixture.sets[0].progress, b1: "green" });
+  await page.getByRole("button", { name: "Study all sections", exact: true }).click();
+  await expect(page.getByLabel("Study section", { exact: true })).toHaveValue("all");
+  await expect(page.locator(".flashcard")).toContainText("Android one");
+});
+
+test("click section progress to switch, clear the old answer and undo, and remember the choice after reload", async ({ page }) => {
+  await open(page);
+  await page.getByRole("button", { name: "Start studying", exact: true }).click();
+  await rate(page, "yellow");
+  await page.getByRole("button", { name: "Reveal answer" }).click();
+  await page.getByText("Section progress", { exact: true }).click();
+  await page.getByRole("button", { name: "Study section: Events", exact: true }).click();
+  await expect(page.locator(".flashcard")).toContainText("Event one");
+  await expect(page.locator(".flashcard")).not.toContainText("Event answer");
+  await expect(page.getByRole("button", { name: "Undo last rating", exact: true })).toHaveCount(0);
+  const beforeReload = await progress(page);
+  await page.reload();
+  await expect(page.getByLabel("Study section", { exact: true })).toHaveValue("section:b");
+  await page.getByRole("button", { name: "Start studying", exact: true }).click();
+  await expect(page.locator(".flashcard")).toContainText("Event one");
+  expect(await progress(page)).toEqual(beforeReload);
+  await page.getByLabel("Study section", { exact: true }).selectOption("section:");
+  await expect(page.locator(".flashcard")).toContainText("Unsectioned question");
+  await expect(page.locator(".study-section-context > strong")).toContainText("Unsectioned cards");
+});
+
+test("random study and green review stay in the selected section, including already-mastered sections", async ({ page }) => {
+  const value = structuredClone(fixture);
+  value.sets[0].cards.push(
+    { id: "b2", sectionId: "b", frontText: "Event two", backText: "Second event answer" },
+    { id: "b3", sectionId: "b", frontText: "Event three", backText: "Third event answer" },
+  );
+  value.sets[0].progress = { ...value.sets[0].progress, a1: "green", b2: "yellow", b3: "green" };
+  await open(page, "learn", value);
+  await page.getByLabel("Study section", { exact: true }).selectOption("section:b");
+  await page.getByLabel("Study order").selectOption("random");
+  await expect(page.locator(".study-section-context > strong")).toContainText("Events · Random order");
+  for (let i = 0; i < 4; i++) {
+    await expect(page.locator(".flashcard")).toContainText(/Event (one|two)/);
+    await rate(page, "yellow");
+  }
+  await page.getByRole("button", { name: "Got it 1", exact: true }).click();
+  await expect(page.locator(".flashcard")).toContainText("Event three");
+  expect((await progress(page)).a1).toBe("green");
+  await page.getByLabel("Study section", { exact: true }).selectOption("section:");
+  await rate(page, "green");
+  await page.getByRole("button", { name: "Got it 1", exact: true }).click();
+  await expect(page.locator(".flashcard")).toContainText("Unsectioned question");
+  const before = await progress(page);
+  await page.reload();
+  await page.getByRole("button", { name: "Review section", exact: true }).click();
+  await expect(page.locator(".flashcard")).toContainText("Unsectioned question");
+  expect(await progress(page)).toEqual(before);
+});
+
+test("selected section syncs with independent ratings and invalid or removed sections fall back safely", async ({ page }) => {
+  await open(page);
+  const result = await page.evaluate(async (before) => {
+    const { statePatch, applyPatch } = await import("/src/lib/sync-merge.js");
+    const { normalizeState } = await import("/src/lib/model.js");
+    before = normalizeState(before);
+    const local = structuredClone(before), remote = structuredClone(before);
+    local.sets[0].studySectionId = "b";
+    remote.sets[0].progress.a1 = "green";
+    const merged = normalizeState(applyPatch(remote, statePatch(before, local)));
+    const section = merged.sets[0].studySectionId;
+    merged.sets[0].sections = merged.sets[0].sections.filter((item) => item.id !== "b");
+    const removed = normalizeState(merged);
+    const removedSelection = removed.sets[0].studySectionId;
+    removed.sets[0].studySectionId = "missing-section";
+    const invalid = normalizeState(removed);
+    return { section, rating: merged.sets[0].progress.a1, removed: removedSelection,
+      invalid: invalid.sets[0].studySectionId, retainedCards: invalid.sets[0].cards.length };
+  }, fixture);
+  expect(result).toEqual({ section: "b", rating: "green", removed: null, invalid: null, retainedCards: 4 });
+  await page.getByLabel("Study section", { exact: true }).selectOption("section:b");
+  await page.getByRole("link", { name: "Card editor", exact: true }).last().click();
+  await page.locator(".sections-editor summary").click();
+  await page.locator(".section-edit-list li").filter({ hasText: "Events" }).getByRole("button", { name: "Remove", exact: true }).click();
+  await page.getByRole("link", { name: "Study", exact: true }).last().click();
+  await expect(page.getByLabel("Study section", { exact: true })).toHaveValue("all");
 });

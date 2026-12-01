@@ -70,9 +70,6 @@ export default function FlashcardsApp() {
     0,
   );
   const activeCounts = counts(activeSet);
-  const masteredPercent = activeSet?.cards.length
-    ? Math.round((activeCounts.green / activeSet.cards.length) * 100)
-    : 0;
   const query = search.trim().toLowerCase();
   const filteredSets = sets.filter(
     (set) =>
@@ -96,14 +93,20 @@ export default function FlashcardsApp() {
   const sessionCard = activeSet?.cards.find(
     (card) => card.id === session?.currentId,
   );
-  const groups = sectionGroups(activeSet);
-  const learningGroup = groups.find((group) => group.cards.some((card) => activeSet.progress?.[card.id] !== "green"));
-  const sessionCardEligible = sessionCard && (pile === "green"
+  const groups = useMemo(() => sectionGroups(activeSet), [activeSet]);
+  const selectedGroup = groups.find((group) => group.id === activeSet?.studySectionId) || null;
+  const studySet = useMemo(() => selectedGroup
+    ? { ...activeSet, cards: selectedGroup.cards } : activeSet, [activeSet, selectedGroup]);
+  const studyCounts = counts(studySet);
+  const masteredPercent = studySet?.cards.length
+    ? Math.round((studyCounts.green / studySet.cards.length) * 100) : 0;
+  const learningGroup = sectionGroups(studySet).find((group) => group.cards.some((card) => activeSet.progress?.[card.id] !== "green"));
+  const sessionCardEligible = sessionCard && studySet.cards.some((card) => card.id === sessionCard.id) && (pile === "green"
     ? activeSet.progress[sessionCard.id] === "green"
     : activeSet.progress[sessionCard.id] !== "green" && (order === "random" || learningGroup?.cards.some((card) => card.id === sessionCard.id)));
   const currentCard = !session?.currentId || sessionCardEligible ? sessionCard : activeSet?.cards.find((card) =>
-    card.id === nextStudyCard(activeSet, activeSet.progress, null, order, pile).currentId);
-  const currentGroup = groups.find((group) => group.cards.some((card) => card.id === currentCard?.id)) || learningGroup;
+    card.id === nextStudyCard(studySet, activeSet.progress, null, order, pile).currentId);
+  const currentGroup = selectedGroup || groups.find((group) => group.cards.some((card) => card.id === currentCard?.id)) || learningGroup;
   const blankCard = useMemo(
     () => (activeSetId ? emptyCard() : null),
     [activeSetId],
@@ -188,6 +191,7 @@ export default function FlashcardsApp() {
     const assignedIds = activeSet.cards.filter((card) => card.sectionId === section.id).map((card) => card.id);
     updateSet(setId, (set) => ({ ...set,
       sections: set.sections.filter((item) => item.id !== section.id),
+      studySectionId: set.studySectionId === section.id ? null : set.studySectionId,
       cards: set.cards.map((card) => card.sectionId === section.id ? { ...card, sectionId: "" } : card),
     }));
     setSession(null); setStudyUndo(null);
@@ -381,7 +385,8 @@ export default function FlashcardsApp() {
       ? Object.fromEntries(activeSet.cards.map((card) => [card.id, "red"]))
       : activeSet.progress || {};
     if (reset) updateSet(activeSet.id, (set) => ({ ...set, progress, studyResetId: uid() }));
-    const next = nextStudyCard(activeSet, progress, null, order, reset ? "red" : pile);
+    const reviewCompletedSection = selectedGroup && studyCounts.green === studySet.cards.length;
+    const next = nextStudyCard(studySet, progress, null, order, reset ? "red" : reviewCompletedSection ? "green" : pile);
     setPile(next.pile);
     setSession({
       currentId: next.currentId,
@@ -402,7 +407,7 @@ export default function FlashcardsApp() {
           set.id === activeSet.id ? { ...set, progress } : set,
         ),
       }));
-      const next = nextStudyCard(activeSet, progress, currentCard.id, order, pile);
+      const next = nextStudyCard(studySet, progress, currentCard.id, order, pile);
       setPile(next.pile);
       setSession({
         currentId: next.currentId,
@@ -410,10 +415,10 @@ export default function FlashcardsApp() {
       });
       setShowBack(false);
     },
-    [activeSet, currentCard, showBack, session, order, pile],
+    [activeSet, studySet, currentCard, showBack, session, order, pile],
   );
   function selectPile(value) {
-    const next = nextStudyCard(activeSet, activeSet.progress || {}, null, order, value);
+    const next = nextStudyCard(studySet, activeSet.progress || {}, null, order, value);
     setPile(next.pile);
     setShowBack(false);
     setStudyUndo(null);
@@ -422,6 +427,17 @@ export default function FlashcardsApp() {
         ...previous,
         currentId: next.currentId,
       }));
+  }
+  function selectStudySection(id) {
+    const group = groups.find((item) => item.id === id) || null;
+    const target = group ? { ...activeSet, cards: group.cards } : activeSet;
+    const requestedPile = counts(target).green === target.cards.length ? "green" : "red";
+    const next = nextStudyCard(target, activeSet.progress, null, order, requestedPile);
+    updateSet(activeSet.id, (set) => ({ ...set, studySectionId: group?.id ?? null }));
+    setPile(next.pile);
+    setSession({ currentId: next.currentId, reviewed: 0 });
+    setShowBack(false);
+    setStudyUndo(null);
   }
   function undoRating() {
     if (!studyUndo) return;
@@ -443,7 +459,7 @@ export default function FlashcardsApp() {
         return;
       }
       setShowBack(false);
-      const next = nextStudyCard(activeSet, activeSet.progress, null, value, pile === "green" ? "green" : "red");
+      const next = nextStudyCard(studySet, activeSet.progress, null, value, pile === "green" ? "green" : "red");
       setPile(next.pile);
       setSession((previous) => ({ ...previous, currentId: next.currentId }));
     }
@@ -1182,7 +1198,7 @@ export default function FlashcardsApp() {
                                 onClick={() => selectPile(color)}
                               >
                                 <span className={`confidence-dot ${color}`} />
-                                {label} <span>{activeCounts[color]}</span>
+                                {label} <span>{studyCounts[color]}</span>
                               </button>
                             ))}
                           </div>
@@ -1200,22 +1216,35 @@ export default function FlashcardsApp() {
                           <button className="button restart-study" onClick={() => {
                             startSession(true);
                             notify("Study restarted. Every card is red again.");
-                          }}>Restart study</button>
+                          }}>{selectedGroup ? "Restart entire set" : "Restart study"}</button>
                         </div>
                         {!!activeSet.sections?.length && <div className="study-section-context">
-                          <strong>{order === "random" ? "All sections · Random order" : currentGroup
+                          <label className="study-section-picker">
+                            <span>Study section</span>
+                            <select aria-label="Study section" value={selectedGroup ? `section:${selectedGroup.id}` : "all"}
+                              onChange={(event) => selectStudySection(event.target.value === "all" ? null : event.target.value.slice(8))}>
+                              <option value="all">All sections</option>
+                              {groups.map((group) => <option key={group.id} value={`section:${group.id}`}>{group.name}</option>)}
+                            </select>
+                          </label>
+                          <strong>{selectedGroup ? `${selectedGroup.name} · ${order === "random" ? "Random order" : `Section ${groups.indexOf(selectedGroup) + 1} of ${groups.length}`}`
+                            : order === "random" ? "All sections · Random order" : currentGroup
                             ? `${currentGroup.name} · Section ${groups.indexOf(currentGroup) + 1} of ${groups.length}`
                             : "All sections completed"}</strong>
-                          <p>{pile === "green" ? "Review mastered cards. Choose red or yellow to continue learning."
+                          <p>{selectedGroup ? "Study only this section. You can switch sections at any time."
+                            : pile === "green" ? "Review mastered cards. Choose red or yellow to continue learning."
                             : order === "random" ? "Mix all unfinished cards across sections."
-                            : "Make every card in this section green to unlock the next."}</p>
+                            : "Finish each section in order, or choose any section above."}</p>
                           <details className="section-progress-list">
                             <summary>Section progress</summary>
-                            <ol>{groups.map((group, index) => {
+                            <ol>{groups.map((group) => {
                               const mastered = group.cards.filter((card) => activeSet.progress[card.id] === "green").length;
-                              const locked = order === "ordered" && learningGroup && index > groups.indexOf(learningGroup);
                               return <li key={group.id} className={group.id === currentGroup?.id ? "current-section" : ""}>
-                                <span>{group.name}</span><small>{mastered}/{group.cards.length} green{locked ? " · Locked" : mastered === group.cards.length ? " · Complete" : ""}</small>
+                                <button type="button" className="section-study-link" aria-label={`Study section: ${group.name}`}
+                                  aria-pressed={selectedGroup?.id === group.id} onClick={() => selectStudySection(group.id)}>
+                                  <span>{group.name}</span><small>{mastered}/{group.cards.length} green{mastered === group.cards.length ? " · Complete" : ""}</small>
+                                  <span className="section-jump-label">Study <Icon name="arrow" size={14} /></span>
+                                </button>
                               </li>;
                             })}</ol>
                           </details>
@@ -1224,7 +1253,7 @@ export default function FlashcardsApp() {
                           <div className="progress-track">
                             <div style={{ width: `${masteredPercent}%` }} />
                           </div>
-                          <span>{masteredPercent}% mastered</span>
+                          <span>{masteredPercent}% {selectedGroup ? "of section " : ""}mastered</span>
                         </div>
                         {!session ? (
                           <div className="study-intro">
@@ -1247,10 +1276,11 @@ export default function FlashcardsApp() {
                             </p>
                             <button
                               className="button primary"
-                              onClick={() => masteredPercent === 100 && pile !== "green"
+                              onClick={() => !selectedGroup && masteredPercent === 100 && pile !== "green"
                                 ? startSession(true) : startSession()}
                             >
-                              {masteredPercent === 100 && pile !== "green"
+                              {selectedGroup && masteredPercent === 100 ? "Review section"
+                                : masteredPercent === 100 && pile !== "green"
                                 ? "Practice again"
                                 : "Start studying"}
                               <Icon name="arrow" size={17} />
@@ -1363,24 +1393,24 @@ export default function FlashcardsApp() {
                             </span>
                             <h2>
                               {masteredPercent === 100
-                                ? "You made it stick."
+                                ? selectedGroup ? "Section complete." : "You made it stick."
                                 : "This pile is all caught up."}
                             </h2>
                             <p>
                               {masteredPercent === 100
-                                ? `You've mastered all ${activeSet.cards.length} cards in this set. Nice work.`
+                                ? `You've mastered all ${studySet.cards.length} cards in this ${selectedGroup ? "section. Choose another section whenever you're ready." : "set. Nice work."}`
                                 : "Choose another pile to keep going, or take a well-earned break."}
                             </p>
                             <div className="completion-actions">
                               <button
                                 className="button primary"
                                 onClick={() =>
-                                  masteredPercent === 100
+                                  selectedGroup && masteredPercent === 100 ? selectStudySection(null) : masteredPercent === 100
                                     ? startSession(true)
                                     : selectPile("red")
                                 }
                               >
-                                {masteredPercent === 100
+                                {selectedGroup && masteredPercent === 100 ? "Study all sections" : masteredPercent === 100
                                   ? "Practice again"
                                   : "Continue practicing"}
                                 <Icon name="arrow" size={17} />

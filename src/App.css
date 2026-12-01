@@ -1515,6 +1515,14 @@ kbd {
 .study-section-context > strong { font-size: 13px; line-height: 1.6; }
 .study-section-context p { margin: 5px 0 10px; }
 .section-progress-list .current-section { font-weight: 600; color: #536348; }
+.study-section-picker { display: grid; gap: 7px; margin-bottom: 16px; font-size: 12px; font-weight: 600; }
+.study-section-picker select { width: 100%; min-width: 0; max-width: 100%; padding: 11px 12px; border: 1px solid #d4dac9; border-radius: 7px; background: #fff; color: #354331; font: inherit; font-size: 13px; }
+.section-progress-list li { padding: 0; }
+.section-study-link { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; width: 100%; padding: 13px 8px; border: 0; border-radius: 5px; background: transparent; color: inherit; text-align: left; font: inherit; cursor: pointer; }
+.section-study-link > span:first-child { flex: 1; min-width: 140px; }
+.section-study-link:hover, .section-study-link[aria-pressed="true"] { background: #e5ebdc; }
+.section-study-link:focus-visible { outline: 2px solid #b56449; outline-offset: 2px; }
+.section-study-link .section-jump-label { display: inline-flex; align-items: center; gap: 4px; color: #657854; font-size: 11px; }
 .study-settings { flex-wrap: wrap; }
 .restart-study { font-size: 11px; padding: 9px 13px; }
 @media (max-width: 600px) {

@@ -172,6 +172,8 @@ export function normalizeState(value) {
       cards,
       sections,
       progress,
+      studySectionId: sectionGroups({ cards, sections }).some((group) => group.id === set.studySectionId)
+        ? set.studySectionId : null,
       color: COLORS.includes(set.color)
         ? set.color
         : COLORS[index % COLORS.length],
