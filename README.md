@@ -4,7 +4,7 @@ A local-first React app for creating flashcard sets, browsing questions and answ
 
 **Live app:** https://daguilar2023.github.io/flashcards/
 
-GitHub Pages and the Supabase database are configured. Choose **Sync devices → Create an account**, confirm your email, and sign in with that same account on your phone and computer. The seeded Android midterm set is already included.
+GitHub Pages and the Supabase database are configured. Choose **Sync devices → Create an account**, confirm your email, and sign in with that same account on your phone and computer. The seeded Mobile Software Engineering final review set is already included.
 
 ## Run locally
 
@@ -50,11 +50,17 @@ The site is published by `.github/workflows/pages.yml`. In GitHub Settings → P
 
 Progress from the old localhost URL stays in that browser's storage. To carry it to the published site, Export it from localhost and Import it on the published site once; then sign in to sync it. A fresh device downloads the cloud version without resetting its ratings to red. Export remains available as a backup. Use the same published URL on each device.
 
-## Android midterm study set
+## Mobile Software Engineering final review set
 
-The app includes **Android Midterm · October 8, 2026**, with 86 review cards plus four XML layout practice cards in the review sheet's order. Every main bullet and widget/layout/navigation sub-bullet is represented, including the eight reading reminders. Section counts are 6, 6, 7, 8, 24, 20, 7, and 12. Answers include relevant Java/XML practice fragments and PDF page references to the supplied professor slides (lectures 1, 2, 4, 5, 6, 7, 8, 10, 11, 12, and 13). Supplemental explanations are labeled for gaps outside the navigation section, such as the Java compiler, R.java, and ViewPager; textbook content was not added. Version answers explicitly follow the lecture table.
+The existing Android midterm set is now **Mobile Software Engineering · Final · December 3, 2026**. It retains the same internal set ID so that the update reaches the existing account instead of installing a duplicate set. The bundled set has **137 cards across 14 sections**, including the four previously requested XML layout exercises. Counts by section are 6, 6, 7, 8, 24, 20, 7, 11, 7, 10, 7, 11, 6, and 7.
 
-The set installs once, alongside existing sets, without replacing their cards or progress. Its 90 cards are assigned to the eight review topics as sections. Previously installed copies gain these sections once, preserving edits and ratings; deliberate unassignment is preserved afterward. Edits and deliberate deletions are preserved after refreshing. Its source is `src/data/android-midterm.json`; `src/lib/midterm.js` handles the one-time installation. Bundled overview cards are self-contained; a versioned content repair updates only unchanged original text in existing local and cloud copies, preserving personal edits, deletions, assignments, and ratings. Use Export for a transferable backup.
+The final review adds 50 cards (including six new section reading reminders and the DTD/physical-DP questions), revises 26 existing cards, and retires three old IDs: the standalone XML Schema card is replaced by DTD; DP conversion is merged into the combined DP definition/conversion card; and the standalone single-Activity question is absent from the final review. Activity/fragment lifecycle prompts now ask for three callbacks. XML layout exercises remain relevant to the final's picture-to-XML requirement.
+
+New explanations come exclusively from the supplied Final review slides, with page references, bullet explanations, tables and relevant Java/XML/SQL/JSON examples. Code fragments adapt lecture examples and identify required surrounding app setup. The assets/raw-resources card explicitly flags partial slide coverage: the decks list both as read-only and show asset access, but do not directly explain the complete raw-resource versus asset distinction. Previously authorized compiler and R.java supplemental explanations from the midterm remain clearly labeled; no new outside-source material is added. ViewPager answers now use Lecture 13's coverage.
+
+Content version 6 upgrades the existing set once in local storage and in the cloud: rename the set, update only unchanged bundled fronts/backs, retire the three obsolete bundled IDs, insert the new cards in review order, and append sections 9–14. Retained cards keep their confidence colors, personal edits, images, and explicit section assignments. New cards start red. Removed old cards are not resurrected; subsequent edits, deletions, renames, and unassignment survive refresh. Unrelated study sets remain unchanged.
+
+The compatibility filename is `src/data/android-midterm.json`. The migration manifest is `src/data/final-review-migration.json`; installation and repairs remain in `src/lib/midterm.js` and `src/lib/midterm-corrections.js`. SQL is now available in the code editor and syntax highlighting. Export remains available for a transferable backup.
 
 ## VR Portfolio 1 personalized quiz deck
 

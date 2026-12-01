@@ -13,7 +13,7 @@ async function browseNavigation(page) {
 
 test("all navigation answers use Lecture 13, have bullets, and show readable XML and Java examples", async ({ page }, testInfo) => {
   await browseNavigation(page);
-  await expect(page.locator(".answer-sheet-card")).toHaveCount(12);
+  await expect(page.locator(".answer-sheet-card")).toHaveCount(nav.length);
   for (const answer of await page.locator(".answer-sheet-back").all()) {
     await expect(answer).toContainText("Slides: 13, IntroToNavPatterns");
     await expect(answer).not.toContainText("Supplemental");
@@ -76,7 +76,7 @@ test("existing cloud navigation answers update once without resetting ratings or
       tableRetained: set.cards.find((card) => card.id.endsWith("-061")).backText === tableBefore,
       restored: set.cards.some((card) => card.id.endsWith("-075")) };
   }, { seed, originals, nav });
-  expect(result).toEqual({ writes: 1, cards: 89, navigation: 11, version: 5, ratingsRetained: true,
+  expect(result).toEqual({ writes: 1, cards: seed.cards.length - 1, navigation: nav.length - 1, version: seed.studyContentVersion, ratingsRetained: true,
     updated: true, note: "My drawer notes", front: "My tab question", assignment: "", tableRetained: true, restored: false });
 });
 
@@ -89,7 +89,7 @@ test("older navigation overview variants upgrade and new answers survive reload 
     overview.backText = originals[overview.id].backText[0];
     const old = { ...seed, cards: [overview], studyContentVersion: 2, progress: { [overview.id]: "green" } };
     const repaired = normalizeState({ sets: [old], installedStudySets: [seed.id] }).sets[0];
-    return { front: repaired.cards[0].frontText, back: repaired.cards[0].backText, rating: repaired.progress[overview.id] };
+    return { front: repaired.cards.find((card) => card.id === overview.id).frontText, back: repaired.cards.find((card) => card.id === overview.id).backText, rating: repaired.progress[overview.id] };
   }, { seed, originals });
   expect(legacy.front).toContain('class="prompt-list"');
   expect(legacy.back).toContain("IntroToNavPatterns");

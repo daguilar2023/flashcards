@@ -365,6 +365,8 @@ export function RichEditor({ side, html, image, onChange, onImage, onError }) {
                   "rust",
                   "bash",
                   "json",
+                  "sql",
+                  "xml",
                   "markdown",
                   "html",
                   "css",

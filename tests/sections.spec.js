@@ -10,7 +10,7 @@ const fixture = {
       { id: "a2", sectionId: "a", frontText: "Android two", backText: "Answer two" },
       { id: "other", frontText: "Unsectioned question", backText: "Unsectioned answer" },
     ], progress: { a1: "red", b1: "red", a2: "red", other: "red" },
-  }], activeSetId: "sections", installedStudySets: ["android-midterm-fall-2026", "vr-portfolio-1-fall-2026"],
+  }], activeSetId: "sections", installedStudySets: ["android-midterm-fall-2026", "vr-portfolio-1-fall-2026", "animal-behavior-exam-2-2026"],
 };
 async function open(page, route = "learn", value = fixture) {
   await page.addInitScript(({ key, value }) => {
@@ -135,7 +135,7 @@ test("existing midterm upgrades once without losing edits, ratings, or optional 
     return { sections: set.sections.length, assignment, unassigned: reloaded.sets[0].cards[0].sectionId,
       answer: set.cards[0].backText, progress: set.progress[set.cards[0].id] };
   });
-  expect(result).toEqual({ sections: 8, assignment: "midterm-section-1", unassigned: "", answer: "My answer", progress: "green" });
+  expect(result).toEqual({ sections: 14, assignment: "midterm-section-1", unassigned: "", answer: "My answer", progress: "green" });
 });
 
 test("sync preserves concurrent section edits and resets every remote rating", async ({ page }) => {

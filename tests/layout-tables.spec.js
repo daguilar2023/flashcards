@@ -67,12 +67,12 @@ test("table sanitization blocks scripts and content repair preserves edited answ
     const edited = { ...structuredClone(seed), studyContentVersion: 3, cards: [{ ...card, backText: "My own table notes" }], progress: { [card.id]: "green" } };
     const normalized = normalizeState({ sets: [edited], activeSetId: seed.id, installedStudySets: [seed.id] }).sets[0];
     const deleted = normalizeState({ sets: [{ ...edited, cards: [] }], installedStudySets: [seed.id] }).sets[0];
-    return { html, back: normalized.cards[0].backText, color: normalized.progress[card.id], cards: deleted.cards.length };
+    return { html, back: normalized.cards.find((item) => item.id === card.id).backText, color: normalized.progress[card.id], restored: deleted.cards.some((item) => item.id === card.id) };
   }, { seed, card });
   expect(result.html).toContain('<th scope="col">');
   expect(result.html).toContain("<table>");
   expect(result.html).not.toMatch(/<script|onclick|onerror|alert\(/);
   expect(result.back).toBe("My own table notes");
   expect(result.color).toBe("green");
-  expect(result.cards).toBe(0);
+  expect(result.restored).toBe(false);
 });

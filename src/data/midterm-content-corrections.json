@@ -2,9 +2,13 @@
   "android-midterm-2026-036": {
     "frontText": [
       "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Describe in general the purpose and basic characteristics of:</p>",
-      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Describe the purpose and basic characteristics of these Android widgets: TextView, EditText, Button, ImageView, Spinner, CheckBox, RadioButton and RadioGroup, DatePicker, AnalogClock and TextClock, VideoView, ViewPager, and ProgressBar.</p>"
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Describe the purpose and basic characteristics of these Android widgets: TextView, EditText, Button, ImageView, Spinner, CheckBox, RadioButton and RadioGroup, DatePicker, AnalogClock and TextClock, VideoView, ViewPager, and ProgressBar.</p>",
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Describe the purpose and basic characteristics of these Android widgets:</p><ul class=\"prompt-list\"><li>TextView</li><li>EditText</li><li>Button</li><li>ImageView</li><li>Spinner</li><li>CheckBox</li><li>RadioButton and RadioGroup</li><li>DatePicker</li><li>AnalogClock and TextClock</li><li>VideoView</li><li>ViewPager</li><li>ProgressBar</li></ul>"
     ],
-    "backText": "<p>The following twelve cards cover the widgets in this bullet’s list: TextView, EditText, Button, ImageView, Spinner, CheckBox, RadioButton/RadioGroup, DatePicker, AnalogClock/TextClock, VideoView, ViewPager, and ProgressBar.</p><p>For each, be able to say what it displays or accepts, how the user interacts with it, and the important property or method illustrated by the lecture. The individual cards include relevant examples.</p><p><em>Slides: 7, pp. 7–111; 11, p. 87; 12, p. 75. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    "backText": [
+      "<p>The following twelve cards cover the widgets in this bullet’s list: TextView, EditText, Button, ImageView, Spinner, CheckBox, RadioButton/RadioGroup, DatePicker, AnalogClock/TextClock, VideoView, ViewPager, and ProgressBar.</p><p>For each, be able to say what it displays or accepts, how the user interacts with it, and the important property or method illustrated by the lecture. The individual cards include relevant examples.</p><p><em>Slides: 7, pp. 7–111; 11, p. 87; 12, p. 75. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
+      "<p>These are the widgets named in the midterm review:</p><ul><li><strong>TextView:</strong> Displays text such as a label or result; text can be set in XML or changed in Java.</li><li><strong>EditText:</strong> Accepts editable user input; hint prompts the user and inputType configures the expected input.</li><li><strong>Button:</strong> Triggers an action when clicked, commonly through an OnClickListener.</li><li><strong>ImageView:</strong> Displays a drawable image; src chooses it and scaleType controls how it fits.</li><li><strong>Spinner:</strong> Shows the selected item and lets the user choose from a list, supplied through entries or an adapter.</li><li><strong>CheckBox:</strong> An independent checked/unchecked option; multiple CheckBoxes may be checked.</li><li><strong>RadioButton and RadioGroup:</strong> Mutually exclusive choices: selecting one RadioButton in a RadioGroup clears the previous selection.</li><li><strong>DatePicker:</strong> Lets the user select a year, month, and day; supports calendar and spinner presentations.</li><li><strong>AnalogClock and TextClock:</strong> Display the current time with hour/minute hands or formatted text, respectively. TextClock supports 12/24-hour formats and a time zone.</li><li><strong>VideoView:</strong> Displays and plays video; a MediaController supplies playback controls.</li><li><strong>ViewPager:</strong> Presents pages the user moves between by swiping, supplied through an adapter. Supplemental: the slides mention paging but do not explain it in detail.</li><li><strong>ProgressBar:</strong> Indicates work in progress. Indeterminate mode shows ongoing work with an unknown completion amount; determinate mode uses max and progress to show a known amount.</li></ul><p><em>Slides: 7, pp. 7–111; 11, p. 87; 12, p. 75. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
   },
   "android-midterm-2026-055": {
     "frontText": "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Be able to describe the main principles governing placement of Views in:</p>",
@@ -67,5 +71,205 @@
   "android-midterm-2026-086": {
     "frontText": "<p><span class=\"topic-label\">8. Navigational patterns</span></p><p>Explain how a single activity application works</p>",
     "backText": "<p>The slides show Activities hosting and replacing Fragments through FragmentManager/FragmentTransactions, including a landscape Activity with both list and detail fragments.</p><p><strong>Supplemental explanation:</strong> A <strong>single-Activity application</strong> uses one Activity as the host for multiple destinations, commonly represented by Fragments. Navigation changes the fragment(s) displayed in a container rather than starting a new Activity for every screen. The host and fragment manager coordinate transitions; reversible fragment transactions can be added to a back stack so Back returns to the previous fragment destination. This is a general explanation built from the hosting/transaction concepts; the supplied slides do not provide a dedicated single-Activity navigation architecture lesson.</p><p><em>Slides: 12, pp. 3–20, 24–39, 65–69. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+  },
+  "android-midterm-2026-001": {
+    "frontText": [
+      "<p><span class=\"topic-label\">1. The Android system</span></p><p>Carefully review chapters 1 and 2 (in your textbook) and lecture slides on eLC</p>"
+    ],
+    "backText": [
+      "<p>Study the Android introduction and development tools in <strong>Lecture 1: IntroToMobileDevelopment</strong> and <strong>Lecture 2: AndroidStudioSetup</strong>. For this deck, the lecture slides supply the material; no textbook content has been added.</p><ul><li>Versions: Lecture 1, pp. 25–27.</li><li>Licensing: Lecture 1, pp. 24 and 28.</li><li>Architecture: Lecture 1, pp. 34–41.</li><li>Google service APIs: Lecture 1, p. 42.</li><li>Android Studio, Gradle, emulator: Lecture 2, pp. 3, 18, 20–23.</li></ul><p><em>Slides: 1, pp. 24–42; 2, pp. 3, 18, 20–23. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-006": {
+    "frontText": [
+      "<p><span class=\"topic-label\">1. The Android system</span></p><p>Be able to describe (in general) Android Studio and its basic components (IDE, Java compiler, Gradle, the Emulator) and their purposes</p>"
+    ],
+    "backText": [
+      "<ul><li><strong>Android Studio / IDE:</strong> an integrated development environment based on IntelliJ IDEA. It brings together editing, project organization, layout tools, building, running, and debugging.</li><li><strong>Gradle:</strong> the build automation system. It coordinates the project build and its libraries/plugins; build configuration and synchronization are part of the Studio workflow.</li><li><strong>Emulator:</strong> runs a virtual Android device on the computer so you can run, test, and debug an app in different device configurations. The slides say it is not a substitute for testing on a real device.</li><li><strong>Java tooling:</strong> the setup slides identify the bundled JDK/JBR.</li></ul><p>Keep the roles distinct: the IDE is your workspace, the compiler translates source, Gradle coordinates the build, and the emulator runs the app for testing.</p><p><strong>Supplemental explanation:</strong> The slides name the Java tooling but do not explain the compiler’s role directly. A Java compiler translates .java source into .class bytecode; Android’s build tools then prepare that code for Android execution. The compiler is different from ART on the device.</p><p><em>Slides: 2, pp. 3, 6, 18, 20–23; 5, pp. 11–13, 43–55. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-011": {
+    "frontText": [
+      "<p><span class=\"topic-label\">2. Event-driven systems</span></p><p>Be able to describe event handlers (also referred to as callbacks or listeners)</p>"
+    ],
+    "backText": [
+      "<p>An <strong>event handler</strong> is code that responds to a particular event. The lecture also calls these callbacks or listeners. A handler must be registered with the event source; the system invokes it when the corresponding event occurs.</p><p>The JavaFX slides show a separate EventHandler class, a method reference, and a lambda. A compact JavaFX registration looks like:</p><pre><code class=\"language-java\">button.setOnAction(event -&gt; {\n    System.out.println(&quot;Button clicked&quot;);\n});</code></pre><p>An Android click-listener example, using the pattern in the Android slides:</p><pre><code class=\"language-java\">Button button = findViewById(R.id.pushButton);\nbutton.setOnClickListener(view -&gt; {\n    count++;\n    countText.setText(Integer.toString(count));\n});</code></pre><p>The registration runs while setting up the UI; the listener body runs later when the button is clicked.</p><p><em>Slides: 4, pp. 9–10, 22–29; 6, pp. 50–51. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-016": {
+    "frontText": [
+      "<p><span class=\"topic-label\">3. Android application components</span></p><p>Describe the activity life cycle – be familiar with all of the main lifecycle callbacks</p>"
+    ],
+    "backText": [
+      "<p>Know all seven main Activity callbacks:</p><ul><li><strong>onCreate(Bundle):</strong> initialize the Activity and create its UI; restore saved state when available.</li><li><strong>onStart():</strong> the Activity becomes visible.</li><li><strong>onResume():</strong> the Activity is in the foreground and ready for interaction; resume work/acquire needed resources.</li><li><strong>onPause():</strong> the Activity is losing foreground interaction, possibly while still visible; prepare to stop, pause animations/playback, and release resources as described in the lecture.</li><li><strong>onStop():</strong> the Activity is no longer visible.</li><li><strong>onRestart():</strong> called when returning from the stopped state, before onStart().</li><li><strong>onDestroy():</strong> final cleanup when the Activity is destroyed; the slides warn that a process killed for low resources may not get this callback.</li></ul><p><strong>Common sequences:</strong><br>Initial launch: onCreate → onStart → onResume.<br>Stopped and returning: onRestart → onStart → onResume.<br>Brief interruption: onPause → onResume.<br>Normally finishing: onPause → onStop → onDestroy.</p><pre><code class=\"language-java\">@Override\nprotected void onCreate(Bundle savedInstanceState) {\n    super.onCreate(savedInstanceState);\n    setContentView(R.layout.activity_main);\n}</code></pre><p><em>Slides: 8, pp. 5–29; 6, pp. 65–72. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-017": {
+    "frontText": [
+      "<p><span class=\"topic-label\">3. Android application components</span></p><p>Describe why is saving application’s state necessary, considering device orientation changes or an application being killed due to low resources</p>"
+    ],
+    "backText": [
+      "<p>An orientation change can destroy and recreate the Activity. Android may also kill a background app’s process when resources are low. Values stored only in fields—such as a count or selected list index—can be lost when new instances are created.</p><p>Save the UI state in the Bundle passed to <strong>onSaveInstanceState</strong>, and restore it in onCreate (or onRestoreInstanceState). A Bundle holds key–value pairs. Do not rely on onDestroy to save important data; it may not run when the process is killed.</p><pre><code class=\"language-java\">private int selectedIndex = 0;\n\n@Override\nprotected void onCreate(Bundle savedInstanceState) {\n    super.onCreate(savedInstanceState);\n    setContentView(R.layout.activity_main);\n    if (savedInstanceState != null) {\n        selectedIndex = savedInstanceState.getInt(&quot;selectedIndex&quot;, 0);\n    }\n    // Use selectedIndex to restore the selected content.\n}\n\n@Override\nprotected void onSaveInstanceState(Bundle outState) {\n    super.onSaveInstanceState(outState);\n    outState.putInt(&quot;selectedIndex&quot;, selectedIndex);\n}</code></pre><p>The fragments slides’ AndroidVersionsFragments example uses a selected list index to show the appropriate details after rotation. The Activity slides also distinguish saved UI state from application data that needs persistent storage.</p><p><em>Slides: 8, pp. 27, 36–43; 12, pp. 65–69. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-018": {
+    "frontText": [
+      "<p><span class=\"topic-label\">3. Android application components</span></p><p>Describe the purpose of an Intent and know how to start a new activity</p>"
+    ],
+    "backText": [
+      "<p>An <strong>Intent</strong> is an asynchronous message describing an action to perform. The slides show Intents used with Activities, services, and broadcast receivers. An explicit Intent identifies the target component; Intents can also carry extra key–value data.</p><p>Inside an Activity, start another Activity with an explicit Intent:</p><pre><code class=\"language-java\">Intent intent = new Intent(this, DetailsActivity.class);\nintent.putExtra(&quot;selectedIndex&quot;, selectedIndex);\nstartActivity(intent);</code></pre><p>The target Activity can read the extra:</p><pre><code class=\"language-java\">Bundle extras = getIntent().getExtras();\nif (extras != null) {\n    int selectedIndex = extras.getInt(&quot;selectedIndex&quot;);\n}</code></pre><p>The target Activity must be declared in the app’s manifest. The slides also show action/data Intents, such as viewing a URI.</p><p><em>Slides: 8, pp. 53–64. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-020": {
+    "frontText": [
+      "<p><span class=\"topic-label\">4. XML</span></p><p>Carefully review lecture slides on eLC (XML)</p>"
+    ],
+    "backText": [
+      "<p>Use <strong>Lecture 10: XML</strong>: data/markup pp. 2–12; elements/attributes pp. 15–20; namespaces pp. 25–27 and 43–45; schema pp. 28–30; Android uses pp. 41–48. Practice reading a layout and distinguishing tags, attributes, and namespace prefixes.</p><p><em>Slides: 10, pp. 2–48. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-022": {
+    "frontText": [
+      "<p><span class=\"topic-label\">4. XML</span></p><p>Understand XML tags and elements</p>"
+    ],
+    "backText": [
+      "<p>A <strong>tag</strong> marks an element’s beginning or end; an <strong>element</strong> is the complete unit, including its tags and content. Elements can contain text, child elements, or both. An empty element can use a self-closing tag.</p><pre><code class=\"language-xml\">&lt;student&gt;\n    &lt;name&gt;Daniel&lt;/name&gt;\n    &lt;course code=&quot;Mobile&quot; /&gt;\n&lt;/student&gt;</code></pre><ul><li><code>&lt;name&gt;</code> is a start tag; <code>&lt;/name&gt;</code> is its end tag.</li><li><code>&lt;name&gt;Daniel&lt;/name&gt;</code> is the whole name element.</li><li><code>&lt;course code=\"Mobile\" /&gt;</code> is an empty element with an attribute.</li><li>Child elements are nested within their parent; closing tags must match the nesting.</li></ul><p><em>Slides: 10, pp. 9–16. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-023": {
+    "frontText": [
+      "<p><span class=\"topic-label\">4. XML</span></p><p>Describe the purpose of XML attributes</p>"
+    ],
+    "backText": [
+      "<p><strong>XML attributes</strong> supply additional information about an element. They appear as name–value pairs in the element’s start tag (or empty-element tag), with the value quoted.</p><pre><code class=\"language-xml\">&lt;Button\n    android:layout_width=&quot;wrap_content&quot;\n    android:layout_height=&quot;wrap_content&quot;\n    android:text=&quot;Submit&quot; /&gt;</code></pre><p>Here <code>android:text=\"Submit\"</code> sets the Button’s label, and the width/height attributes set its sizing. The Button is the element; text, layout_width, and layout_height are attributes. Attributes configure the element without becoming separate child elements.</p><p><em>Slides: 10, pp. 17–20, 47–48. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-025": {
+    "frontText": [
+      "<p><span class=\"topic-label\">4. XML</span></p><p>Understand the need for XML namespaces and convenience of namespace prefixes</p>"
+    ],
+    "backText": [
+      "<p><strong>Namespaces</strong> prevent naming conflicts when a document uses names from different vocabularies. A namespace URI identifies the vocabulary; a prefix is a short local name bound to that URI.</p><pre><code class=\"language-xml\">&lt;LinearLayout\n    xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;\n    android:layout_width=&quot;match_parent&quot;\n    android:layout_height=&quot;match_parent&quot;\n    android:orientation=&quot;vertical&quot; /&gt;</code></pre><p>The declaration binds <code>android</code> to the namespace URI. The prefix lets you write <code>android:orientation</code> instead of repeatedly writing a long namespace identifier. A prefix is an alias; the associated URI determines the namespace. The lecture’s other examples use separate prefixes to distinguish identically named elements.</p><p><em>Slides: 10, pp. 25–27, 43–45. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-026": {
+    "frontText": [
+      "<p><span class=\"topic-label\">4. XML</span></p><p>Be able to name one of the commonly used Android XML namespace prefixes</p>"
+    ],
+    "backText": [
+      "<p>A commonly used Android XML namespace prefix is <strong>android</strong>:</p><pre><code class=\"language-xml\">xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;</code></pre><p>Examples are <code>android:id</code> and <code>android:text</code>. The slides also show <strong>app</strong> for application/support-library attributes (such as ConstraintLayout constraints) and <strong>tools</strong> for development-tool attributes.</p><p><em>Slides: 10, pp. 43–45. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-028": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Carefully review chapter 7 and lecture slides on eLC</p>"
+    ],
+    "backText": [
+      "<p>Study <strong>Lecture 6: SecondApp-LayoutEditor</strong> for Views, IDs, setters, and units; <strong>Lecture 7: ExploringBuildingBlocks</strong> for individual widgets; and <strong>Lecture 11: IntroductionToLayouts</strong> for padding and adapter examples.</p><p>ViewPager is only mentioned and R.java is used without a direct explanation. Their cards explicitly identify the supplemental explanation. “EditView” in the attributes bullet is treated as <strong>EditText</strong>, the widget named elsewhere in the review and slides.</p><p><em>Slides: 6, pp. 11–18, 46–61; 7, pp. 6–111; 11, pp. 19–21, 70–87. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-030": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Understand the need for a View’s identifier in XML</p>"
+    ],
+    "backText": [
+      "<p>A View’s <strong>identifier</strong> lets application code retrieve that View and lets other Views refer to it in a layout—for example, when defining constraints.</p><pre><code class=\"language-xml\">&lt;TextView\n    android:id=&quot;@+id/countText&quot;\n    android:layout_width=&quot;wrap_content&quot;\n    android:layout_height=&quot;wrap_content&quot;\n    android:text=&quot;0&quot; /&gt;</code></pre><pre><code class=\"language-java\">TextView countText = findViewById(R.id.countText);\ncountText.setText(&quot;1&quot;);</code></pre><p><code>@+id/countText</code> declares the ID; <code>R.id.countText</code> refers to it from Java. Call findViewById after loading the layout containing the View. A View you need to manipulate should have an ID; IDs also distinguish Views in saved UI state and layout references shown in the slides.</p><p><em>Slides: 6, pp. 16–18, 46–48; 7, p. 6; 11, pp. 93–107. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-033": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Be able to define a Density-independent Pixel (DP)</p>"
+    ],
+    "backText": [
+      "<p>A <strong>density-independent pixel (dp / DP)</strong> is a virtual sizing unit based on a <strong>160dpi</strong> reference screen. At 160dpi, <strong>1dp corresponds to 1 physical pixel</strong>.</p><p>At higher densities, a dp uses more physical pixels; at lower densities, fewer. It is therefore different from a fixed physical pixel count. Use dp for dimensions such as spacing and View sizes.</p><p><em>Slides: 6, pp. 53–59. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-035": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Define a Scale-independent Pixel (SP)</p>"
+    ],
+    "backText": [
+      "<p>A <strong>scale-independent pixel (sp / SP)</strong> scales like dp and additionally respects the user’s font-size preference. The slides recommend it for text sizing.</p><pre><code class=\"language-xml\">android:textSize=&quot;18sp&quot;</code></pre><p>Remember: <strong>dp</strong> for general dimensions and spacing; <strong>sp</strong> for text size so the text follows the user’s font scaling.</p><p><em>Slides: 6, p. 61. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-047": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p><em>Purpose and basic characteristics</em></p><p>ViewPager</p>"
+    ],
+    "backText": [
+      "<p>The slides list <strong>ViewPager / ViewPager2</strong> among UI tools and mention paging fragments, but do not explain it in detail.</p><p><strong>Supplemental explanation:</strong> A ViewPager presents a sequence of pages that the user moves between by swiping. Pages can be Views or fragment-based screens supplied through an adapter. It is useful for sibling pages, and it can be paired with tabs to indicate or select the current page. Focus on its paging/swiping role; no detailed implementation is supplied in the lectures.</p><p><em>Slides: 11, p. 87; 12, p. 75. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-049": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>For TextView, EditView, Button, and ImageView be able to name a few principal XML attributes and provide their meaning (i.e., attributes other than common ones, such as layout_width)</p>"
+    ],
+    "backText": [
+      "<p>“EditView” is interpreted as <strong>EditText</strong>, matching the review’s widget list. Know attributes beyond the common width/height properties:</p><ul><li><strong>TextView:</strong> text = displayed text or @string resource; textSize = text size (sp); lines/minLines/maxLines = line count constraints; ems/minEms/maxEms = width in text-based em units; autoLink = automatic link handling for matching text.</li><li><strong>EditText:</strong> hint = empty-field prompt; inputType = expected input/keyboard type (for example number or textEmailAddress); lines = number of displayed lines; it also inherits TextView properties.</li><li><strong>Button:</strong> text = label; textAllCaps = whether the label is shown in uppercase; textSize = label size.</li><li><strong>ImageView:</strong> src or app:srcCompat = drawable image; scaleType = image scaling/alignment; contentDescription = descriptive text for the image; rotation = angle of rotation.</li></ul><pre><code class=\"language-xml\">&lt;EditText\n    android:layout_width=&quot;match_parent&quot;\n    android:layout_height=&quot;wrap_content&quot;\n    android:hint=&quot;Email address&quot;\n    android:inputType=&quot;textEmailAddress&quot; /&gt;</code></pre><p><em>Slides: 7, pp. 9–14, 29–39, 50–51, 68–69; 6, pp. 41–44; 11, pp. 47–50. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-050": {
+    "frontText": [
+      "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Describe the purpose of the R.java class and the findViewById method</p>"
+    ],
+    "backText": [
+      "<p><strong>findViewById</strong> retrieves a View with a specified resource ID from the loaded View hierarchy. It gives Java code access to the object so you can read/change properties and register listeners.</p><pre><code class=\"language-java\">setContentView(R.layout.activity_main);\nTextView label = findViewById(R.id.messageText);\nlabel.setText(&quot;Hello&quot;);</code></pre><p>The slides repeatedly use <code>R.layout</code> for layouts and <code>R.id</code> for View identifiers.</p><p><strong>Supplemental explanation:</strong> <strong>R / R.java</strong> is the build-generated resource class. Its nested groups identify resources such as R.layout.activity_main, R.id.messageText, and R.string.app_name. Use these identifiers to refer to resources from Java; do not manually edit the generated class. This role is not directly explained in the supplied slides.</p><p><em>Slides: 6, pp. 17–18, 46–51; 7, p. 6; 11, pp. 6, 74. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-053": {
+    "frontText": [
+      "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Describe what is a layout in Android</p>"
+    ],
+    "backText": [
+      "<p>A <strong>layout</strong> is a container that determines how its child Views are arranged and sized. Different layout classes apply different placement rules—for example, a row/column, stacked Views, table cells, or constraints.</p><p>The layout itself is a View, typically a <strong>ViewGroup</strong>. It can contain widgets and other layouts. The UI hierarchy can be declared in XML or created in Java.</p><p><em>Slides: 6, pp. 19–22; 11, pp. 3–4, 9–15. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-054": {
+    "frontText": [
+      "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Explain the difference between layouts specified in XML and programmatically</p>"
+    ],
+    "backText": [
+      "<p><strong>XML layout:</strong> declare the View hierarchy and initial properties in a resource file. Android inflates it into View objects, for example through setContentView(R.layout.activity_main).</p><p><strong>Programmatic layout:</strong> construct View objects in Java, set their properties, add them to a ViewGroup, and use the result as the Activity’s content. Both approaches produce a View hierarchy.</p><pre><code class=\"language-java\">LinearLayout layout = new LinearLayout(this);\nlayout.setOrientation(LinearLayout.VERTICAL);\nTextView label = new TextView(this);\nlabel.setText(&quot;Hello&quot;);\nlayout.addView(label, new LinearLayout.LayoutParams(\n    LinearLayout.LayoutParams.WRAP_CONTENT,\n    LinearLayout.LayoutParams.WRAP_CONTENT));\nsetContentView(layout);</code></pre><p>This fragment goes inside an Activity. XML keeps a static arrangement in resources; Java explicitly constructs and can change the hierarchy while running.</p><p><em>Slides: 11, pp. 5–8. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-062": {
+    "frontText": [
+      "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Describe the basic difference between match_parent, wrap_content, and match_constraint (0dp) when specifying View’s width and height.</p>"
+    ],
+    "backText": [
+      "<ul><li><strong>match_parent:</strong> occupy the parent’s available size along that dimension, accounting for the parent’s padding and layout spacing.</li><li><strong>wrap_content:</strong> use the size needed for the View’s content and its padding.</li><li><strong>match_constraint (0dp in ConstraintLayout):</strong> let constraints determine the size. With opposing start/end constraints and width=0dp, the View fills the space between those constraints, accounting for margins.</li></ul><p>Context matters: <strong>0dp in a weighted LinearLayout</strong> means the base size is zero and weight supplies its allocated space. It is not automatically match_constraint in every layout.</p><pre><code class=\"language-xml\">android:layout_width=&quot;0dp&quot;\napp:layout_constraintStart_toStartOf=&quot;parent&quot;\napp:layout_constraintEnd_toEndOf=&quot;parent&quot;</code></pre><p><em>Slides: 11, pp. 17–19, 27–38, 104–107. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-064": {
+    "frontText": [
+      "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Explain what is an ArrayAdapter and why is it needed</p>"
+    ],
+    "backText": [
+      "<p>An <strong>ArrayAdapter</strong> connects an array/list of data items to the item Views displayed by a list-style widget, such as a Spinner or ListView. It uses an item layout to render each data item.</p><pre><code class=\"language-java\">String[] versions = { &quot;Android 15&quot;, &quot;Android 16&quot;, &quot;Android 17&quot; };\nArrayAdapter&lt;String&gt; adapter = new ArrayAdapter&lt;&gt;(\n    this, android.R.layout.simple_spinner_item, versions);\nadapter.setDropDownViewResource(\n    android.R.layout.simple_spinner_dropdown_item);\nSpinner spinner = findViewById(R.id.versionSpinner);\nspinner.setAdapter(adapter);</code></pre><p>The data array supplies the items; the layout resource supplies their appearance; setAdapter attaches the bridge to the widget. Inside a Fragment, use the appropriate host context, as in the fragment examples.</p><p><em>Slides: 11, pp. 70–75, 78–79; 7, pp. 23–27, 41–46. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-065": {
+    "frontText": [
+      "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Explain when nesting of layouts is useful/necessary</p>"
+    ],
+    "backText": [
+      "<p><strong>Nesting layouts</strong> is useful when different parts of a screen need different placement rules. For example, a vertical LinearLayout can hold a heading, then a horizontal LinearLayout containing two buttons, then another result View.</p><p>The slides’ counter app uses this kind of nesting, and later examples combine other layouts. A nested layout is itself a child ViewGroup. The lecture also warns that excessive nesting can be suboptimal, so use it where the arrangement benefits from separate containers.</p><p><em>Slides: 6, pp. 33–44; 11, pp. 22–23, 38, 63–64. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-070": {
+    "frontText": [
+      "<p><span class=\"topic-label\">7. Fragments</span></p><p>Explain how fragments promote code reuse</p>"
+    ],
+    "backText": [
+      "<p>Put the layout and behavior for one UI feature into a <strong>Fragment class</strong>, then host that class wherever it is needed. Different Activities or layouts can reuse the same fragment instead of copying its UI and logic.</p><p>The lecture’s master/detail examples reuse list and details fragments: the portrait arrangement uses separate screens, while the landscape arrangement places both pieces together. The reusable unit is the fragment’s implementation; the host controls how it is presented.</p><p><em>Slides: 12, pp. 3–10, 24–39, 65–69. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
+  },
+  "android-midterm-2026-072": {
+    "frontText": [
+      "<p><span class=\"topic-label\">7. Fragments</span></p><p>Describe the fragment life cycle – name and describe the main fragment callbacks</p>"
+    ],
+    "backText": [
+      "<p>Know the lifecycle callbacks named by the androidx fragment lecture:</p><ul><li><strong>onAttach:</strong> attached to the host/context.</li><li><strong>onCreate:</strong> initialize the Fragment itself.</li><li><strong>onCreateView:</strong> create/inflate and return the Fragment’s View hierarchy.</li><li><strong>onViewCreated:</strong> set up the created Views and their listeners; the lecture points to this instead of the deprecated onActivityCreated.</li><li><strong>onStart:</strong> Fragment becomes visible.</li><li><strong>onResume:</strong> active/resumed for interaction.</li><li><strong>onPause:</strong> leaving the resumed state.</li><li><strong>onStop:</strong> no longer started/visible.</li><li><strong>onDestroyView:</strong> the Fragment’s View hierarchy is destroyed.</li><li><strong>onDestroy:</strong> Fragment instance is being destroyed.</li><li><strong>onDetach:</strong> detached from the host.</li></ul><p>Creation order: attach → create → createView → viewCreated → start → resume. Normal teardown passes through pause → stop → destroyView → destroy → detach. The View hierarchy can be destroyed while the Fragment instance is retained on the fragment back stack, so distinguish onDestroyView from onDestroy.</p><pre><code class=\"language-java\">@Override\npublic View onCreateView(LayoutInflater inflater,\n                         ViewGroup container, Bundle savedInstanceState) {\n    return inflater.inflate(R.layout.fragment_details, container, false);\n}</code></pre><p><em>Slides: 12, pp. 11–12, 22–23, 46–64. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>"
+    ]
   }
 }
