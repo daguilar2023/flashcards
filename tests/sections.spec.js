@@ -31,6 +31,7 @@ async function progress(page) {
 test("ordered study finishes each section, then unsectioned cards, using only three piles", async ({ page }) => {
   await open(page);
   await expect(page.locator(".pile-tabs button")).toHaveCount(3);
+  await expect(page.locator(".study-section-context > strong")).toContainText("Section 1 of 3");
   await expect(page.getByRole("button", { name: /To practice/ })).toHaveCount(0);
   await page.getByText("Section progress", { exact: true }).click();
   await expect(page.locator(".section-progress-list")).not.toContainText("Locked");

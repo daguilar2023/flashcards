@@ -1229,7 +1229,7 @@ export default function FlashcardsApp() {
                           </label>
                           <strong>{selectedGroup ? `${selectedGroup.name} · ${order === "random" ? "Random order" : `Section ${groups.indexOf(selectedGroup) + 1} of ${groups.length}`}`
                             : order === "random" ? "All sections · Random order" : currentGroup
-                            ? `${currentGroup.name} · Section ${groups.indexOf(currentGroup) + 1} of ${groups.length}`
+                            ? `${currentGroup.name} · Section ${groups.findIndex((group) => group.id === currentGroup.id) + 1} of ${groups.length}`
                             : "All sections completed"}</strong>
                           <p>{selectedGroup ? "Study only this section. You can switch sections at any time."
                             : pile === "green" ? "Review mastered cards. Choose red or yellow to continue learning."
