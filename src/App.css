@@ -2460,6 +2460,27 @@ kbd {
   padding: 0;
   background: transparent;
 }
+/* Compact lecture comparisons fit a phone; four-column attribute references
+   retain their wider, horizontally scrollable presentation. */
+.rich-content .attribute-table:not(:has(thead th:nth-child(4))) {
+  min-width: 0;
+}
+.rich-content .attribute-table:not(:has(thead th:nth-child(4))) th:nth-child(n) {
+  width: auto;
+}
+@media (max-width: 600px) {
+  .rich-content .attribute-table:not(:has(thead th:nth-child(4))) {
+    font-size: 13px;
+  }
+  .rich-content .attribute-table:not(:has(thead th:nth-child(4))) th,
+  .rich-content .attribute-table:not(:has(thead th:nth-child(4))) td {
+    padding: 9px;
+  }
+  .rich-content .attribute-table:not(:has(thead th:nth-child(4))) caption {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
 .rich-content .attribute-note {
   padding: 12px 15px;
   border-left: 3px solid #87966e;

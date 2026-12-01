@@ -114,11 +114,13 @@ test("all new final cards render readable sources, tables and code on desktop an
   await expect(page.locator(".answer-sheet-card")).toHaveCount(1);
   await expect(page.locator("code.language-sql .token.keyword").first()).toBeVisible();
   await expect(page.locator(".answer-sheet-back")).toContainText("Without WHERE");
+  expect(await page.locator(".attribute-table-scroll").evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: `test-results/final-sql-${testInfo.project.name}.png`, fullPage: true });
   await page.getByLabel("Search questions and answers").fill("Explain what these common theme/style attributes");
   await expect(page.locator(".answer-sheet-back table")).toHaveCount(1);
   await expect(page.locator(".answer-sheet-back")).toContainText("colorControlHighlight");
+  expect(await page.locator(".attribute-table-scroll").evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: `test-results/final-theme-table-${testInfo.project.name}.png`, fullPage: true });
   await page.getByLabel("Search questions and answers").fill("difference between assets and raw resources");
