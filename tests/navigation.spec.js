@@ -76,7 +76,7 @@ test("existing cloud navigation answers update once without resetting ratings or
       tableRetained: set.cards.find((card) => card.id.endsWith("-061")).backText === tableBefore,
       restored: set.cards.some((card) => card.id.endsWith("-075")) };
   }, { seed, originals, nav });
-  expect(result).toEqual({ writes: 1, cards: seed.cards.length - 1, navigation: nav.length - 1, version: seed.studyContentVersion, ratingsRetained: true,
+  expect(result).toEqual({ writes: 1, cards: seed.cards.length, navigation: nav.length, version: seed.studyContentVersion, ratingsRetained: true,
     updated: true, note: "My drawer notes", front: "My tab question", assignment: "", tableRetained: true, restored: false });
 });
 

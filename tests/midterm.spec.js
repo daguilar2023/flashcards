@@ -21,7 +21,7 @@ test("default final set covers the review bullets plus four layout exercises in 
   expect(set.cards.reduce((groups, card) => {
     groups[parseInt(card.topic)] = (groups[parseInt(card.topic)] || 0) + 1;
     return groups;
-  }, {})).toEqual({ 1: 6, 2: 6, 3: 7, 4: 8, 5: 24, 6: 20, 7: 7, 8: 11, 9: 7, 10: 10, 11: 7, 12: 11, 13: 6, 14: 7 });
+  }, {})).toEqual({ 1: 5, 2: 5, 3: 6, 4: 7, 5: 23, 6: 19, 7: 6, 8: 10, 9: 6, 10: 9, 11: 6, 12: 10, 13: 5, 14: 6 });
   await page.reload();
   await expect(page.locator(".deck-card")).toHaveCount(3);
   await page.screenshot({ path: `test-results/midterm-library-${testInfo.project.name}.png`, fullPage: true });
@@ -57,14 +57,11 @@ test("ordered study uses red yellow green, supports long answers, and can switch
   await page.getByRole("button", { name: "Start studying", exact: true }).click();
   // Clicking the body flips the card; buttons and selectable code remain independent.
   await page.locator(".flashcard .rich-content").click();
-  await expect(page.locator(".flashcard")).toContainText("Lecture 1: IntroToMobileDevelopment");
+  await expect(page.locator(".flashcard")).toContainText("Android 15, Android 16, and Android 17");
   await page.locator(".rating-button.red").click();
-  await expect(page.locator(".flashcard")).toContainText("most recent versions");
-  await page.getByRole("button", { name: "Reveal answer" }).click();
-  await page.locator(".rating-button.yellow").click();
   await expect(page.locator(".flashcard")).toContainText("Android system licensing");
   await page.getByRole("button", { name: "Reveal answer" }).click();
-  await page.locator(".rating-button.green").click();
+  await page.locator(".rating-button.yellow").click();
   await expect(page.locator(".flashcard")).toContainText("basic Android architecture");
   await page.getByRole("button", { name: "Reveal answer" }).click();
   await expect(page.locator(".answer-content")).toContainText("Linux kernel");

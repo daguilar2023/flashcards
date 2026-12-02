@@ -52,7 +52,7 @@ test("the actual midterm upgrades in place once, preserves ratings and edits, an
       dtdBeforeNamespaces, dpBeforeSp,
       notDuplicated: state.sets.filter((item) => item.id === seed.id).length === 1 };
   }, { initial: studiedMidterm(), seed, migration, reminderIds });
-  expect(result).toEqual({ sameId: true, name: seed.name, cards: 130, sections: 14,
+  expect(result).toEqual({ sameId: true, name: seed.name, cards: 124, sections: 14,
     ratingsPreserved: true, addedRed: true, idempotent: true, notes: "My lifecycle notes", unassigned: "",
     extra: "green", unrelated: "yellow", retired: false, restoredReminders: false,
     restoredNew: false, laterName: "My final study plan", dtdBeforeNamespaces: true, dpBeforeSp: true, notDuplicated: true });
@@ -105,7 +105,7 @@ test("all new final cards render readable sources, tables and code on desktop an
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/#/browse");
   await page.getByRole("button", { name: "All questions & answers", exact: true }).click();
-  await expect(page.locator(".answer-sheet-card")).toHaveCount(137);
+  await expect(page.locator(".answer-sheet-card")).toHaveCount(123);
   for (const card of seed.cards.filter((card) => migration.newCardIds.includes(card.id))) {
     expect(card.backText).toContain("Source: Lecture");
     expect(card.backText).not.toContain("Supplemental explanation");
@@ -140,7 +140,7 @@ test("saved old local progress loads the final and survives refresh and export",
   await expect(page.locator(".local-status")).toContainText("Saved on this device");
   await page.reload();
   const saved = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)), key);
-  expect(saved.sets[0].cards).toHaveLength(130);
+  expect(saved.sets[0].cards).toHaveLength(124);
   expect(saved.sets[0].progress["personal-extra"]).toBe("green");
   const download = page.waitForEvent("download");
   await page.getByRole("button", { name: "Export backup", exact: true }).click();
@@ -150,4 +150,80 @@ test("saved old local progress loads the final and survives refresh and export",
   expect(exported.sets[0].sections).toHaveLength(14);
   expect(exported.sets[0].progress).toEqual(saved.sets[0].progress);
   await page.screenshot({ path: `test-results/final-library-${testInfo.project.name}.png`, fullPage: true });
+});
+
+function finalBeforeReminderCleanup() {
+  const set = structuredClone(seed);
+  set.studyContentVersion = 6;
+  const oldReminders = oldSeed.cards.filter((card) => reminderIds.includes(card.id));
+  const finalReminders = seed.sections.slice(8).map((section, i) => ({
+    id: `android-final-2026-${["files", "database", "web", "development", "testing", "themes"][i]}-reading`,
+    sectionId: section.id, frontText: `<p>${section.name}</p><p>Carefully review the slides on eLC</p>`, backText: "Reading reminder",
+  }));
+  set.cards.push(...structuredClone(oldReminders), ...finalReminders);
+  // A repurposed former reminder is a real personal question and should stay.
+  set.cards.find((card) => card.id === reminderIds[0]).frontText = "My Android practice question";
+  set.cards.find((card) => card.id === reminderIds[0]).backText = "My personal answer";
+  set.cards.push({ id: "custom-reading-reminder", frontText: "<p>Carefully <strong>review</strong> extra slides</p>", backText: "Reminder" });
+  set.cards.find((card) => card.id.endsWith("-016")).backText = "My lifecycle notes";
+  set.progress = Object.fromEntries(set.cards.map((card, i) => [card.id, ["green", "yellow", "red"][i % 3]]));
+  set.studySectionId = seed.sections[8].id;
+  return { sets: [set], activeSetId: set.id,
+    installedStudySets: [seed.id, "vr-portfolio-1-fall-2026", "animal-behavior-exam-2-2026"] };
+}
+
+test("saved final removes only review reminders on refresh and keeps notes, ratings and the selected section", async ({ page }) => {
+  const initial = finalBeforeReminderCleanup();
+  await page.addInitScript(({ key, initial }) => {
+    if (!localStorage.getItem(key)) localStorage.setItem(key, JSON.stringify(initial));
+  }, { key, initial });
+  await page.goto("/#/learn");
+  await expect(page.locator(".local-status")).toContainText("Saved on this device");
+  await expect(page.getByLabel("Study section", { exact: true })).toHaveValue(`section:${seed.sections[8].id}`);
+  await page.getByRole("button", { name: "Start studying", exact: true }).click();
+  await expect(page.locator(".flashcard")).not.toContainText("Carefully review");
+  await page.reload();
+  const saved = await page.evaluate((key) => JSON.parse(localStorage.getItem(key)).sets[0], key);
+  const retained = initial.sets[0].cards.filter((card) => !/carefully\s+review/i.test(card.frontText.replace(/<[^>]*>/g, " ")));
+  expect(saved.cards.map((card) => card.id)).toEqual(retained.map((card) => card.id));
+  expect(saved.progress).toEqual(Object.fromEntries(retained.map((card) => [card.id, initial.sets[0].progress[card.id]])));
+  expect(saved.cards).toHaveLength(124);
+  expect(saved.studySectionId).toBe(seed.sections[8].id);
+  expect(saved.cards.find((card) => card.id === reminderIds[0]).backText).toBe("My personal answer");
+  expect(saved.cards.find((card) => card.id.endsWith("-016")).backText).toBe("My lifecycle notes");
+});
+
+test("reminder cleanup uploads once and reaches another device without resetting surviving ratings", async ({ page }) => {
+  await page.goto("/");
+  const result = await page.evaluate(async (initial) => {
+    const { CloudSync } = await import("/src/lib/cloud-sync.js");
+    const { normalizeState } = await import("/src/lib/model.js");
+    const { withStudySets } = await import("/src/lib/study-sets.js");
+    let row = { state: structuredClone(initial), version: 1 }, writes = 0;
+    const client = {
+      from: () => ({ select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: structuredClone(row) }) }) }) }),
+      rpc: async (_name, args) => {
+        writes++; row = { state: structuredClone(args.next_state), version: row.version + 1 };
+        return { data: structuredClone(row) };
+      },
+    };
+    const cache = { getItem: () => null, setItem: () => {} };
+    let first = normalizeState(structuredClone(initial));
+    const one = new CloudSync({ client, userId: "user", getState: () => first,
+      onState: (state) => { first = state; }, onStatus: () => {}, cache });
+    await one.sync(); await one.sync();
+    let second = withStudySets({ sets: [], activeSetId: null });
+    const two = new CloudSync({ client, userId: "user", getState: () => second,
+      onState: (state) => { second = state; }, onStatus: () => {}, cache });
+    await two.sync(); one.stop(); two.stop();
+    const saved = row.state.sets[0];
+    return { writes, count: saved.cards.length, version: saved.studyContentVersion,
+      reminders: saved.cards.filter((card) => /carefully\s+review/i.test(card.frontText.replace(/<[^>]*>/g, " "))).length,
+      ratingsKept: saved.cards.every((card) => saved.progress[card.id] === initial.sets[0].progress[card.id]),
+      sameCards: JSON.stringify(second.sets[0].cards) === JSON.stringify(saved.cards),
+      sameRatings: JSON.stringify(second.sets[0].progress) === JSON.stringify(saved.progress),
+      section: saved.studySectionId === initial.sets[0].studySectionId };
+  }, finalBeforeReminderCleanup());
+  expect(result).toEqual({ writes: 1, count: 124, version: 7, reminders: 0,
+    ratingsKept: true, sameCards: true, sameRatings: true, section: true });
 });

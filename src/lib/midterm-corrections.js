@@ -5,6 +5,7 @@ import DOMPurify from "dompurify";
 
 // Repair only unchanged bundled text. Personal edits, removed cards, section
 // assignments, and color ratings remain part of the student's saved workspace.
+// Version 7 also removes reading-reminder cards, as requested by the student.
 export function correctMidtermContent(set) {
   if (set.id !== midterm.id) return set;
   const migrateFinal = !(set.studyContentVersion >= finalMigration.version);
@@ -49,7 +50,8 @@ export function correctMidtermContent(set) {
       // intentional unassignment remain unchanged.
       if (set.sectionSchemaVersion || card.sectionId != null) return card;
       const original = midterm.cards.find((item) => item.id === card.id);
-      return original ? { ...card, sectionId: original.sectionId } : card;
+      const sectionId = original?.sectionId || midterm.sections.find((section) => section.name === card.topic)?.id;
+      return sectionId ? { ...card, sectionId } : card;
     });
     const ids = new Set(cards.map((card) => card.id));
     const added = new Set();
@@ -73,6 +75,14 @@ export function correctMidtermContent(set) {
       progress: Object.fromEntries(cards.map((card) => [card.id,
         added.has(card.id) ? "red" : set.progress?.[card.id] || "red",
       ])),
+    };
+  }
+  if (!(set.studyContentVersion >= 7)) {
+    const cards = corrected.cards.filter((card) => !/\bcarefully\s+review\b/i.test(
+      (card.frontText || "").replace(/<[^>]*>/g, " "),
+    ));
+    corrected = { ...corrected, cards,
+      progress: Object.fromEntries(cards.map((card) => [card.id, corrected.progress?.[card.id] || "red"])),
     };
   }
   return corrected;

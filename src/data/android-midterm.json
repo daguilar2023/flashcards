@@ -4,16 +4,6 @@
   "color": "sage",
   "cards": [
     {
-      "id": "android-midterm-2026-001",
-      "topic": "1. The Android system",
-      "frontText": "<p><span class=\"topic-label\">1. The Android system</span></p><p>Carefully review chapters 1 and 2 and lecture slides on eLC</p>",
-      "backText": "<p>Study the Android introduction and development tools in <strong>Lecture 1: IntroToMobileDevelopment</strong> and <strong>Lecture 2: AndroidStudioSetup</strong>. For this deck, the lecture slides supply the material; no textbook content has been added.</p><ul><li>Versions: Lecture 1, pp. 25–27.</li><li>Licensing: Lecture 1, pp. 24 and 28.</li><li>Architecture: Lecture 1, pp. 34–41.</li><li>Google service APIs: Lecture 1, p. 42.</li><li>Android Studio, Gradle, emulator: Lecture 2, pp. 3, 18, 20–23.</li></ul><p><em>Slides: 1, pp. 24–42; 2, pp. 3, 18, 20–23. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-1",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-midterm-2026-002",
       "topic": "1. The Android system",
       "frontText": "<p><span class=\"topic-label\">1. The Android system</span></p><p>Be able to state a few of the most recent versions of the Android system</p>",
@@ -64,16 +54,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-midterm-2026-007",
-      "topic": "2. Event-driven systems",
-      "frontText": "<p><span class=\"topic-label\">2. Event-driven systems</span></p><p>Carefully review lecture slides on eLC (Java GUI)</p>",
-      "backText": "<p>Use <strong>Lecture 4: JavaGUI-EventDriven</strong>, especially pp. 2–13 for the core model and pp. 22–29 for handler implementations. Study the relationship <strong>event source → dispatcher → registered handler</strong>, and contrast that with procedure calls.</p><p><em>Slides: 4, pp. 2–13, 22–29. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-2",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-midterm-2026-008",
       "topic": "2. Event-driven systems",
       "frontText": "<p><span class=\"topic-label\">2. Event-driven systems</span></p><p>Be able to describe a procedure-driven system</p>",
@@ -121,16 +101,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-2",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-midterm-2026-013",
-      "topic": "3. Android application components",
-      "frontText": "<p><span class=\"topic-label\">3. Android application components</span></p><p>Carefully review chapter 4 and lecture slides on eLC</p>",
-      "backText": "<p>Study <strong>Lecture 8: ApplicationComponents</strong> for lifecycle, saved state, and Intents; use <strong>Lecture 6: SecondApp-LayoutEditor</strong> for Activity examples and lifecycle sequences. Manifest examples appear in Lectures 5, 8, and 10. The textbook reading is represented here by the supplied lecture material.</p><p><em>Slides: 6, pp. 3–9, 65–72; 8, pp. 4–69; 10, pp. 41–42. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-3",
       "reviewScope": "final-2026"
     },
     {
@@ -191,16 +161,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-3",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-midterm-2026-020",
-      "topic": "4. XML",
-      "frontText": "<p><span class=\"topic-label\">4. XML</span></p><p>Carefully review lecture slides on eLC (XML)</p>",
-      "backText": "<ul><li><strong>Use Lecture 10: XML.</strong> Review markup/data representation (pp. 2–12), elements and attributes (pp. 15–20), DTDs (pp. 21–24), namespaces (pp. 25–27, 43–45), and Android manifest/layout uses (pp. 41–48).</li><li><strong>Final change:</strong> the explicit validation-format question is now about a DTD, rather than a standalone XML Schema question.</li></ul><p><em>Source: Lecture 10, XML, pp. 2–27, 41–48. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-4",
       "reviewScope": "final-2026"
     },
     {
@@ -271,16 +231,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-4",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-midterm-2026-028",
-      "topic": "5. Views and Widgets",
-      "frontText": "<p><span class=\"topic-label\">5. Views and Widgets</span></p><p>Carefully review chapter 7 and lecture slides on eLC</p>",
-      "backText": "<ul><li><strong>Use Lecture 6</strong> for Views, identifiers, setters, dp and sp; <strong>Lecture 7</strong> for widgets; <strong>Lecture 11</strong> for padding and adapters.</li><li><strong>ViewPager coverage:</strong> Lecture 13 now illustrates swipe pages using ViewPager2.</li><li><strong>New final bullet:</strong> compute the physical size of 1dp using the 160dpi reference in Lecture 6, p. 58.</li><li><strong>Source limitation retained from the midterm:</strong> the slides use R.id/R.layout but do not directly define the generated R.java class. The existing R.java answer labels its supplemental explanation.</li></ul><p><em>Source: Lecture 6, pp. 11–18, 46–61; Lecture 7, pp. 6–111; Lecture 11, pp. 19–21, 70–87; Lecture 13, pp. 33–39. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-5",
       "reviewScope": "final-2026"
     },
     {
@@ -514,16 +464,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-midterm-2026-052",
-      "topic": "6. Layouts and View positioning",
-      "frontText": "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>Carefully review chapter 8 and lecture slides on eLC</p>",
-      "backText": "<p>Use <strong>Lecture 11: IntroductionToLayouts</strong> for this section. Focus on LinearLayout pp. 24–38 and ConstraintLayout pp. 88–119; also review FrameLayout pp. 45–51, TableLayout pp. 52–56, sizes/margins/padding pp. 16–21, and adapters pp. 70–75.</p><p>Lecture 6, pp. 33–44, gives a nested LinearLayout example. Practice translating arrangements into XML rather than only recognizing names.</p><p><em>Slides: 11, pp. 3–119; 6, pp. 33–44. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-6",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-midterm-2026-053",
       "topic": "6. Layouts and View positioning",
       "frontText": "<p><span class=\"topic-label\">6. Layouts and View positioning</span></p><p>What is a layout in Android?</p>",
@@ -718,16 +658,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-midterm-2026-068",
-      "topic": "7. Fragments",
-      "frontText": "<p><span class=\"topic-label\">7. Fragments</span></p><p>Carefully review chapter 9 and lecture slides on eLC</p>",
-      "backText": "<p>Use <strong>Lecture 12: Android Fragments</strong> for modular UI, lifecycle, transactions, and portrait/landscape examples. The <strong>AndroidVersionsFragments</strong> example is in pp. 65–69. Lecture 11, pp. 82–86, compares ListView and ListFragment.</p><p>Focus on how a selected list index is saved/restored and how the same details fragment can be used in different Activity arrangements.</p><p><em>Slides: 12, pp. 3–69; 11, pp. 82–86. PDF page numbers count the cover as page 1. Code examples are practice adaptations of the slide concepts.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-7",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-midterm-2026-069",
       "topic": "7. Fragments",
       "frontText": "<p><span class=\"topic-label\">7. Fragments</span></p><p>Describe why fragments are useful</p>",
@@ -785,16 +715,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-7",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-midterm-2026-075",
-      "topic": "8. Navigational patterns",
-      "frontText": "<p><span class=\"topic-label\">8. Navigational patterns</span></p><p>Carefully review chapter 10 and lecture slides on eLC</p>",
-      "backText": "<ul><li><strong>Use Lecture 13, IntroToNavPatterns:</strong> it covers the navigational patterns listed in this review section.</li><li><strong>Navigation relationships:</strong> lateral, descendant, Back, and ancestral/Up navigation (pp. 14–24), with targets and click-handler code (pp. 30–32).</li><li><strong>Navigation UI:</strong> swipe views, tabs, drawers, and master/detail flow (pp. 33–45); action bars, menus, action buttons, and FABs (pp. 48–69).</li><li><strong>Single activity:</strong> one hosting Activity with different Fragments for different screens (pp. 46–47, 72–73).</li><li><strong>Dialogs:</strong> their purpose, DialogFragment, creation, showing, dismissal, and examples (pp. 76–105).</li></ul><p><em>Slides: 13, IntroToNavPatterns, PDF pp. 14–105. PDF page numbers count the cover as page 1. Code fragments are practice adaptations of the professor’s examples; named Activities, views, and resources must exist in the app.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-8",
       "reviewScope": "final-2026"
     },
     {
@@ -898,16 +818,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-final-2026-files-reading",
-      "topic": "9. Android files and directories",
-      "frontText": "<p><span class=\"topic-label\">9. Android files and directories</span></p><p>Carefully review chapter 15 and slides on eLC</p>",
-      "backText": "<ul><li><strong>Lecture 14: AccessingFilesAndDirectories.</strong> Study storage choices, file permissions, Context methods, regular and XML file reading, and StrictMode.</li><li><strong>Related assets example:</strong> Lecture 16 opens data.csv with getAssets().open().</li><li><strong>Exam focus:</strong> recognize the purpose of methods and explain the difference between storage choices; use the following cards for the individual bullets.</li></ul><p><em>Source: Lecture 14, pp. 5–47; Lecture 16, pp. 50–52. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-9",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-final-2026-storage-areas",
       "topic": "9. Android files and directories",
       "frontText": "<p><span class=\"topic-label\">9. Android files and directories</span></p><p>Understand the areas to store files/directories available to Android developers</p>",
@@ -966,16 +876,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-9",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-final-2026-database-reading",
-      "topic": "10. Relational databases and SQLite",
-      "frontText": "<p><span class=\"topic-label\">10. Relational databases and SQLite</span></p><p>Carefully review chapter 16 and slides on eLC</p>",
-      "backText": "<ul><li><strong>Lecture 15: IntroRDBandORM.</strong> Tables/schema, keys, relationships, selection/projection/joins, SQL, and mapping objects to tables.</li><li><strong>Lecture 16: SQLite.</strong> Dynamic typing/type affinity, SQLiteOpenHelper, background database operations, and RecyclerView.</li><li><strong>Course examples:</strong> Student/Course/Department relationships and the JobLeads table, helper, access class, and adapter.</li></ul><p><em>Source: Lecture 15, pp. 3–28, 32–51, 56–67; Lecture 16, pp. 3–49. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-10",
       "reviewScope": "final-2026"
     },
     {
@@ -1069,16 +969,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-final-2026-web-reading",
-      "topic": "11. Web Services",
-      "frontText": "<p><span class=\"topic-label\">11. Web Services</span></p><p>Carefully review slides on eLC</p>",
-      "backText": "<ul><li><strong>Lecture 19:</strong> RPC, client/server stubs, marshalling and unmarshalling.</li><li><strong>Lecture 20:</strong> resources, URIs, representations, HTTP/CRUD, and client application state.</li><li><strong>Lecture 21:</strong> JSON objects, arrays, values, and the JobLeads resource example.</li><li><strong>Final focus:</strong> the cards follow the six substantive Web Services bullets; SOAP history and full Retrofit implementation are not separate review topics.</li></ul><p><em>Source: Lecture 19, pp. 6–17; Lecture 20, pp. 3–38; Lecture 21, pp. 3–14. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-11",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-final-2026-rpc",
       "topic": "11. Web Services",
       "frontText": "<p><span class=\"topic-label\">11. Web Services</span></p><p>General concept of Remote Procedure Call (RPC)</p>",
@@ -1136,16 +1026,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-11",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-final-2026-development-reading",
-      "topic": "12. System development",
-      "frontText": "<p><span class=\"topic-label\">12. System development</span></p><p>Carefully review chapters 18 and 19 and slides on eLC</p>",
-      "backText": "<ul><li><strong>Lecture 24: SystemDevelopment.</strong> Stakeholders, software process, Agile/Scrum, user stories, confirmation criteria, and epics.</li><li><strong>Lecture 26: DevelopmentWorkflow.</strong> Personas, user flows, screen maps, screen layouts, sketches, wireframes, design comps, and storyboards.</li><li><strong>Study connection:</strong> stakeholders’ needs become requirements/user stories, which guide interaction design, implementation, and testing.</li></ul><p><em>Source: Lecture 24, pp. 2–8, 25–58; Lecture 26, pp. 3–21, 33–59. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-12",
       "reviewScope": "final-2026"
     },
     {
@@ -1249,16 +1129,6 @@
       "reviewScope": "final-2026"
     },
     {
-      "id": "android-final-2026-testing-reading",
-      "topic": "13. App Testing",
-      "frontText": "<p><span class=\"topic-label\">13. App Testing</span></p><p>Carefully review module 27 on eLC and chapter 21 (relevant fragments)</p>",
-      "backText": "<ul><li><strong>Use Lecture 27: App Testing.</strong> Study local versus instrumented tests, verification/validation, fault/error/failure terminology, and the Espresso locate → act → assert sequence.</li><li><strong>Code practice:</strong> identify a View with onView(...), perform an action, then check the expected result.</li><li><strong>Scope:</strong> the cards follow the five substantive testing bullets in the final review.</li></ul><p><em>Source: Lecture 27, pp. 6–11, 18–36. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-13",
-      "reviewScope": "final-2026"
-    },
-    {
       "id": "android-final-2026-local-instrumented",
       "topic": "13. App Testing",
       "frontText": "<p><span class=\"topic-label\">13. App Testing</span></p><p>Understand the difference between local and instrumented tests</p>",
@@ -1306,16 +1176,6 @@
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-13",
-      "reviewScope": "final-2026"
-    },
-    {
-      "id": "android-final-2026-themes-reading",
-      "topic": "14. Themes and styles",
-      "frontText": "<p><span class=\"topic-label\">14. Themes and styles</span></p><p>Carefully review module 28 on eLC and chapter 11</p>",
-      "backText": "<ul><li><strong>Use Lecture 28: Themes and Styles.</strong> Focus on scope (theme versus style), consistency/branding, inheritance, common attributes and meanings, and XML application.</li><li><strong>Resource locations shown:</strong> res/values/themes.xml, res/values/styles.xml, and res/values/colors.xml.</li><li><strong>Practice:</strong> define a style with item elements, extend it using parent, apply style to a View, and apply android:theme in the manifest.</li></ul><p><em>Source: Lecture 28, pp. 5–25, 33–36. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
-      "frontImage": "",
-      "backImage": "",
-      "sectionId": "midterm-section-14",
       "reviewScope": "final-2026"
     },
     {
@@ -1380,26 +1240,22 @@
     }
   ],
   "progress": {
-    "android-midterm-2026-001": "red",
     "android-midterm-2026-002": "red",
     "android-midterm-2026-003": "red",
     "android-midterm-2026-004": "red",
     "android-midterm-2026-005": "red",
     "android-midterm-2026-006": "red",
-    "android-midterm-2026-007": "red",
     "android-midterm-2026-008": "red",
     "android-midterm-2026-009": "red",
     "android-midterm-2026-010": "red",
     "android-midterm-2026-011": "red",
     "android-midterm-2026-012": "red",
-    "android-midterm-2026-013": "red",
     "android-midterm-2026-014": "red",
     "android-midterm-2026-015": "red",
     "android-midterm-2026-016": "red",
     "android-midterm-2026-017": "red",
     "android-midterm-2026-018": "red",
     "android-midterm-2026-019": "red",
-    "android-midterm-2026-020": "red",
     "android-midterm-2026-021": "red",
     "android-midterm-2026-022": "red",
     "android-midterm-2026-023": "red",
@@ -1407,7 +1263,6 @@
     "android-midterm-2026-025": "red",
     "android-midterm-2026-026": "red",
     "android-midterm-2026-027": "red",
-    "android-midterm-2026-028": "red",
     "android-midterm-2026-029": "red",
     "android-midterm-2026-030": "red",
     "android-midterm-2026-031": "red",
@@ -1431,7 +1286,6 @@
     "android-midterm-2026-049": "red",
     "android-midterm-2026-050": "red",
     "android-midterm-2026-051": "red",
-    "android-midterm-2026-052": "red",
     "android-midterm-2026-053": "red",
     "android-midterm-2026-054": "red",
     "android-midterm-2026-055": "red",
@@ -1451,14 +1305,12 @@
     "android-midterm-2026-065": "red",
     "android-midterm-2026-066": "red",
     "android-midterm-2026-067": "red",
-    "android-midterm-2026-068": "red",
     "android-midterm-2026-069": "red",
     "android-midterm-2026-070": "red",
     "android-midterm-2026-071": "red",
     "android-midterm-2026-072": "red",
     "android-midterm-2026-073": "red",
     "android-midterm-2026-074": "red",
-    "android-midterm-2026-075": "red",
     "android-midterm-2026-076": "red",
     "android-midterm-2026-077": "red",
     "android-midterm-2026-078": "red",
@@ -1469,14 +1321,12 @@
     "android-midterm-2026-083": "red",
     "android-midterm-2026-084": "red",
     "android-midterm-2026-085": "red",
-    "android-final-2026-files-reading": "red",
     "android-final-2026-storage-areas": "red",
     "android-final-2026-assets-raw": "red",
     "android-final-2026-file-permissions": "red",
     "android-final-2026-context-files": "red",
     "android-final-2026-xml-files": "red",
     "android-final-2026-strictmode": "red",
-    "android-final-2026-database-reading": "red",
     "android-final-2026-rdb-concepts": "red",
     "android-final-2026-foreign-keys": "red",
     "android-final-2026-relational-operators": "red",
@@ -1486,14 +1336,12 @@
     "android-final-2026-sqlite-helper": "red",
     "android-final-2026-async": "red",
     "android-final-2026-recyclerview": "red",
-    "android-final-2026-web-reading": "red",
     "android-final-2026-rpc": "red",
     "android-final-2026-marshalling": "red",
     "android-final-2026-rest-principles": "red",
     "android-final-2026-uri-http": "red",
     "android-final-2026-http-crud": "red",
     "android-final-2026-json": "red",
-    "android-final-2026-development-reading": "red",
     "android-final-2026-stakeholders": "red",
     "android-final-2026-software-process": "red",
     "android-final-2026-agile-scrum": "red",
@@ -1504,13 +1352,11 @@
     "android-final-2026-screen-layouts": "red",
     "android-final-2026-sketches-wireframes": "red",
     "android-final-2026-comps-storyboards": "red",
-    "android-final-2026-testing-reading": "red",
     "android-final-2026-local-instrumented": "red",
     "android-final-2026-verification-validation": "red",
     "android-final-2026-erroneous-state": "red",
     "android-final-2026-fault": "red",
     "android-final-2026-espresso": "red",
-    "android-final-2026-themes-reading": "red",
     "android-final-2026-theme-style": "red",
     "android-final-2026-theme-reasons": "red",
     "android-final-2026-theme-inheritance": "red",
@@ -1577,6 +1423,6 @@
     }
   ],
   "sectionSchemaVersion": 2,
-  "studyContentVersion": 6,
+  "studyContentVersion": 7,
   "layoutPracticeVersion": 1
 }

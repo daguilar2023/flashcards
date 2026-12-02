@@ -186,7 +186,7 @@ test("legacy cloud midterm sections migrate and save once without changing ratin
     return { writes, sections: set.sections.length, assigned: set.cards.every((card) => card.sectionId),
       cards: set.cards.length, color: set.progress[set.cards[0].id], version: set.sectionSchemaVersion };
   });
-  expect(result).toEqual({ writes: 1, sections: 14, assigned: true, cards: 136, color: "green", version: 2 });
+  expect(result).toEqual({ writes: 1, sections: 14, assigned: true, cards: 122, color: "green", version: 2 });
 });
 
 test("content corrections reach an existing cloud set once and preserve personal edits and ratings", async ({ page }) => {
@@ -235,7 +235,7 @@ test("content corrections reach an existing cloud set once and preserve personal
       revision: set.studyContentVersion };
   });
   expect(result.writes).toBe(1);
-  expect(result.cards).toBe(136);
+  expect(result.cards).toBe(122);
   expect(result.widgets.frontText).toContain("ProgressBar");
   expect(result.widgets.backText).toContain("Displays text");
   expect(result.layouts.frontText).toContain("ConstraintLayout");
@@ -245,5 +245,5 @@ test("content corrections reach an existing cloud set once and preserve personal
   expect(result.progress[result.layouts.id]).toBe("green");
   expect(result.attributes.backText.match(/<table /g)).toHaveLength(4);
   expect(result.progress[result.attributes.id]).toBe("green");
-  expect(result.revision).toBe(6);
+  expect(result.revision).toBe(7);
 });
