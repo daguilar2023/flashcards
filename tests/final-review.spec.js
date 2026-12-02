@@ -108,7 +108,7 @@ test("all new final cards render readable sources, tables and code on desktop an
   await expect(page.locator(".answer-sheet-card")).toHaveCount(123);
   for (const card of seed.cards.filter((card) => migration.newCardIds.includes(card.id))) {
     expect(card.backText).toContain("Source: Lecture");
-    expect(card.backText).not.toContain("Supplemental explanation");
+    if (card.id !== "android-final-2026-assets-raw") expect(card.backText).not.toContain("Supplemental clarification");
   }
   await page.getByLabel("Search questions and answers").fill("4 forms of SQL queries");
   await expect(page.locator(".answer-sheet-card")).toHaveCount(1);
@@ -124,7 +124,13 @@ test("all new final cards render readable sources, tables and code on desktop an
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: `test-results/final-theme-table-${testInfo.project.name}.png`, fullPage: true });
   await page.getByLabel("Search questions and answers").fill("difference between assets and raw resources");
-  await expect(page.locator(".answer-sheet-back")).toContainText("Slide coverage gap");
+  await expect(page.locator(".answer-sheet-back table")).toHaveCount(1);
+  await expect(page.locator(".answer-sheet-back")).toContainText("assets → path; raw → R.raw ID");
+  await expect(page.locator(".answer-sheet-back")).not.toContainText("Slide coverage gap");
+  await expect(page.locator(".answer-sheet-back code.language-java")).toHaveCount(2);
+  expect(await page.locator(".attribute-table-scroll").evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.screenshot({ path: `test-results/assets-raw-${testInfo.project.name}.png`, fullPage: true });
   await page.getByLabel("Search questions and answers").fill("Understand the JSON notation");
   const json = await page.locator("code.language-json").textContent();
   expect(JSON.parse(json)).toHaveLength(2);
@@ -224,6 +230,49 @@ test("reminder cleanup uploads once and reaches another device without resetting
       sameRatings: JSON.stringify(second.sets[0].progress) === JSON.stringify(saved.progress),
       section: saved.studySectionId === initial.sets[0].studySectionId };
   }, finalBeforeReminderCleanup());
-  expect(result).toEqual({ writes: 1, count: 124, version: 7, reminders: 0,
+  expect(result).toEqual({ writes: 1, count: 124, version: 8, reminders: 0,
     ratingsKept: true, sameCards: true, sameRatings: true, section: true });
+});
+
+test("assets comparison replaces the old gap answer once in saved and cloud sets while preserving edits and ratings", async ({ page }) => {
+  const originals = JSON.parse(readFileSync(new URL("../src/data/midterm-content-corrections.json", import.meta.url), "utf8"));
+  await page.goto("/");
+  const result = await page.evaluate(async ({ seed, previous }) => {
+    const { normalizeState, sanitize } = await import("/src/lib/model.js");
+    const { CloudSync } = await import("/src/lib/cloud-sync.js");
+    const id = "android-final-2026-assets-raw";
+    const old = structuredClone(seed);
+    old.studyContentVersion = 7;
+    old.cards.find((card) => card.id === id).backText = previous;
+    old.progress[id] = "green";
+    old.studySectionId = old.sections[8].id;
+    const initial = { sets: [old], activeSetId: old.id,
+      installedStudySets: [old.id, "vr-portfolio-1-fall-2026", "animal-behavior-exam-2-2026"] };
+    const edited = structuredClone(initial);
+    edited.sets[0].cards.find((card) => card.id === id).backText = "My own assets explanation";
+    const deleted = structuredClone(initial);
+    deleted.sets[0].cards = deleted.sets[0].cards.filter((card) => card.id !== id);
+    let row = { state: structuredClone(initial), version: 9 }, writes = 0;
+    let local = normalizeState(structuredClone(initial));
+    const once = JSON.stringify(local);
+    const unchangedCards = local.sets[0].cards.filter((card) => card.id !== id).every((card) =>
+      card.frontText === sanitize(old.cards.find((item) => item.id === card.id).frontText) &&
+      card.backText === sanitize(old.cards.find((item) => item.id === card.id).backText));
+    const client = {
+      from: () => ({ select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: structuredClone(row) }) }) }) }),
+      rpc: async (_name, args) => { writes++; row = { state: structuredClone(args.next_state), version: row.version + 1 }; return { data: structuredClone(row) }; },
+    };
+    const sync = new CloudSync({ client, userId: "user", getState: () => local,
+      onState: (state) => { local = state; }, onStatus: () => {}, cache: { getItem: () => null, setItem: () => {} } });
+    const idempotent = once === JSON.stringify(normalizeState(local));
+    await sync.sync(); await sync.sync(); sync.stop();
+    const saved = row.state.sets[0];
+    return { writes, idempotent, unchangedCards, count: saved.cards.length, section: saved.studySectionId === old.studySectionId,
+      updated: saved.cards.find((card) => card.id === id).backText === sanitize(seed.cards.find((card) => card.id === id).backText),
+      ratings: JSON.stringify(saved.progress) === JSON.stringify(old.progress),
+      edited: normalizeState(edited).sets[0].cards.find((card) => card.id === id).backText,
+      restored: normalizeState(deleted).sets[0].cards.some((card) => card.id === id) };
+  }, { seed, previous: originals["android-final-2026-assets-raw"].backText });
+  expect(result).toEqual({ writes: 1, idempotent: true, unchangedCards: true, count: 123, section: true,
+    updated: true, ratings: true, edited: "My own assets explanation", restored: false });
 });
