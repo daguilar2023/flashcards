@@ -135,6 +135,9 @@ test("all new final cards render readable sources, tables and code on desktop an
   await expect(page.locator(".answer-sheet-back li")).toHaveCount(2);
   await expect(page.locator(".answer-sheet-back pre")).toHaveCount(0);
   await expect(page.locator(".answer-sheet-back")).toContainText("regular files → read the contents; XML → parse the structure");
+  await page.getByLabel("Search questions and answers").fill("Basic principles of RESTful web services");
+  await expect(page.locator(".answer-sheet-back li")).toHaveCount(3);
+  await expect(page.locator(".answer-sheet-back li strong")).toHaveText(["Resources:", "Representations:", "Application state:"]);
   await page.getByLabel("Search questions and answers").fill("Understand the JSON notation");
   const json = await page.locator("code.language-json").textContent();
   expect(JSON.parse(json)).toHaveLength(2);
@@ -234,13 +237,14 @@ test("reminder cleanup uploads once and reaches another device without resetting
       sameRatings: JSON.stringify(second.sets[0].progress) === JSON.stringify(saved.progress),
       section: saved.studySectionId === initial.sets[0].studySectionId };
   }, finalBeforeReminderCleanup());
-  expect(result).toEqual({ writes: 1, count: 124, version: 9, reminders: 0,
+  expect(result).toEqual({ writes: 1, count: 124, version: 10, reminders: 0,
     ratingsKept: true, sameCards: true, sameRatings: true, section: true });
 });
 
 for (const [cardId, title, previousVersion] of [
   ["android-final-2026-assets-raw", "assets comparison", 7],
   ["android-final-2026-xml-files", "simple XML comparison", 8],
+  ["android-final-2026-rest-principles", "three REST concepts", 9],
 ]) test(`${title} replaces the old answer once in saved and cloud sets while preserving edits and ratings`, async ({ page }) => {
   const originals = JSON.parse(readFileSync(new URL("../src/data/midterm-content-corrections.json", import.meta.url), "utf8"));
   await page.goto("/");
@@ -256,7 +260,7 @@ for (const [cardId, title, previousVersion] of [
     const initial = { sets: [old], activeSetId: old.id,
       installedStudySets: [old.id, "vr-portfolio-1-fall-2026", "animal-behavior-exam-2-2026"] };
     const edited = structuredClone(initial);
-    edited.sets[0].cards.find((card) => card.id === id).backText = "My own assets explanation";
+    edited.sets[0].cards.find((card) => card.id === id).backText = "My own explanation";
     const deleted = structuredClone(initial);
     deleted.sets[0].cards = deleted.sets[0].cards.filter((card) => card.id !== id);
     let row = { state: structuredClone(initial), version: 9 }, writes = 0;
@@ -281,5 +285,5 @@ for (const [cardId, title, previousVersion] of [
       restored: normalizeState(deleted).sets[0].cards.some((card) => card.id === id) };
   }, { seed, previous: originals[cardId].backText, cardId, previousVersion });
   expect(result).toEqual({ writes: 1, idempotent: true, unchangedCards: true, count: 123, section: true,
-    updated: true, ratings: true, edited: "My own assets explanation", restored: false });
+    updated: true, ratings: true, edited: "My own explanation", restored: false });
 });

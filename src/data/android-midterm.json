@@ -992,7 +992,7 @@
       "id": "android-final-2026-rest-principles",
       "topic": "11. Web Services",
       "frontText": "<p><span class=\"topic-label\">11. Web Services</span></p><p>Basic principles of RESTful web services: resources, their representations, and application state</p>",
-      "backText": "<ul><li><strong>REST:</strong> REpresentational State Transfer, a design style/pattern centered on resources (data/nouns).</li><li><strong>Resource identity:</strong> give a resource and its subresources distinct URIs, e.g. /account/1144 and /account/1144/balance.</li><li><strong>Representation:</strong> return an encoding of the resource, such as XML, HTML, or JSON. The representation should provide sufficient data and links to related resources.</li><li><strong>Uniform interface:</strong> a small fixed set of HTTP operations applies to the URI-identified resources. Understand which operations make sense on a particular URI.</li><li><strong>Application state:</strong> the lecture describes state at the client. Receiving a representation and following one of its links moves the client into a new application state.</li><li><strong>Example:</strong> GET /parts returns a list with links to /parts/00345; following one returns that part’s details with a link to its specification. This creates navigable state transitions.</li></ul><p><em>Source: Lecture 20, RESTfulWebServices, pp. 3–20, 24–38. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
+      "backText": "<ul><li><strong>Resources:</strong> Things or data the service exposes, identified by a URI—for example, a part at <code>/parts/00345</code>.</li><li><strong>Representations:</strong> The resource’s data sent to the client in a format such as JSON, XML, or HTML.</li><li><strong>Application state:</strong> Where the client is in the application’s flow. Following links to other resources changes this state—for example, moving from a parts list to one part’s details.</li></ul><p><em>Source: Lecture 20, RESTfulWebServices, pp. 3–20, 24–38.</em></p>",
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-11",
@@ -1423,6 +1423,6 @@
     }
   ],
   "sectionSchemaVersion": 2,
-  "studyContentVersion": 9,
+  "studyContentVersion": 10,
   "layoutPracticeVersion": 1
 }
