@@ -862,7 +862,7 @@
       "id": "android-final-2026-xml-files",
       "topic": "9. Android files and directories",
       "frontText": "<p><span class=\"topic-label\">9. Android files and directories</span></p><p>How is handling XML files different from handling other regular files?</p>",
-      "backText": "<ul><li><strong>Regular files:</strong> use Java streams/readers to process bytes, characters, or lines. The lecture uses FileInputStream, InputStreamReader, and BufferedReader.</li><li><strong>XML:</strong> parse document structure—start/end events, element names, and attribute values—rather than treat the file as undifferentiated lines.</li><li><strong>Android XML resource:</strong> getResources().getXml(R.xml.my_pets) supplies an XmlResourceParser. Inspect START_TAG events and read attributes such as name and type.</li><li><strong>Other XML choices named:</strong> SAX, DOM, and XmlPullParser-related interfaces.</li></ul><pre><code class=\"language-java\">XmlResourceParser pets = getResources().getXml(R.xml.my_pets);\nint eventType = -1;\nwhile (eventType != XmlResourceParser.END_DOCUMENT) {\n    if (eventType == XmlResourceParser.START_TAG\n            &amp;&amp; pets.getName().equals(&quot;pet&quot;)) {\n        String name = pets.getAttributeValue(null, &quot;name&quot;);\n        Log.d(DEBUG_TAG, name);\n    }\n    eventType = pets.next();\n}</code></pre><p>The snippet assumes the XML resource and DEBUG_TAG exist and parser exceptions are handled by the surrounding code.</p><p><em>Source: Lecture 14, pp. 19, 30–36. PDF page numbers count the cover as page 1. Explanations use the slides in the Final review folder; code fragments adapt their examples.</em></p>",
+      "backText": "<ul><li><strong>Regular files:</strong> read the contents as bytes or text (often line by line) using streams/readers, such as <code>FileInputStream</code> or <code>BufferedReader</code>.</li><li><strong>XML files:</strong> use an XML parser to read the tags, attributes, and text as structured data. For an Android XML resource, use <code>getResources().getXml(R.xml.my_pets)</code>.</li></ul><p><strong>Remember:</strong> regular files → read the contents; XML → parse the structure.</p><p><em>Source: Lecture 14, pp. 19, 30–36.</em></p>",
       "frontImage": "",
       "backImage": "",
       "sectionId": "midterm-section-9",
@@ -1423,6 +1423,6 @@
     }
   ],
   "sectionSchemaVersion": 2,
-  "studyContentVersion": 8,
+  "studyContentVersion": 9,
   "layoutPracticeVersion": 1
 }

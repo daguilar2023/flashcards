@@ -131,6 +131,10 @@ test("all new final cards render readable sources, tables and code on desktop an
   expect(await page.locator(".attribute-table-scroll").evaluate((el) => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: `test-results/assets-raw-${testInfo.project.name}.png`, fullPage: true });
+  await page.getByLabel("Search questions and answers").fill("How is handling XML files different");
+  await expect(page.locator(".answer-sheet-back li")).toHaveCount(2);
+  await expect(page.locator(".answer-sheet-back pre")).toHaveCount(0);
+  await expect(page.locator(".answer-sheet-back")).toContainText("regular files → read the contents; XML → parse the structure");
   await page.getByLabel("Search questions and answers").fill("Understand the JSON notation");
   const json = await page.locator("code.language-json").textContent();
   expect(JSON.parse(json)).toHaveLength(2);
@@ -230,19 +234,22 @@ test("reminder cleanup uploads once and reaches another device without resetting
       sameRatings: JSON.stringify(second.sets[0].progress) === JSON.stringify(saved.progress),
       section: saved.studySectionId === initial.sets[0].studySectionId };
   }, finalBeforeReminderCleanup());
-  expect(result).toEqual({ writes: 1, count: 124, version: 8, reminders: 0,
+  expect(result).toEqual({ writes: 1, count: 124, version: 9, reminders: 0,
     ratingsKept: true, sameCards: true, sameRatings: true, section: true });
 });
 
-test("assets comparison replaces the old gap answer once in saved and cloud sets while preserving edits and ratings", async ({ page }) => {
+for (const [cardId, title, previousVersion] of [
+  ["android-final-2026-assets-raw", "assets comparison", 7],
+  ["android-final-2026-xml-files", "simple XML comparison", 8],
+]) test(`${title} replaces the old answer once in saved and cloud sets while preserving edits and ratings`, async ({ page }) => {
   const originals = JSON.parse(readFileSync(new URL("../src/data/midterm-content-corrections.json", import.meta.url), "utf8"));
   await page.goto("/");
-  const result = await page.evaluate(async ({ seed, previous }) => {
+  const result = await page.evaluate(async ({ seed, previous, cardId, previousVersion }) => {
     const { normalizeState, sanitize } = await import("/src/lib/model.js");
     const { CloudSync } = await import("/src/lib/cloud-sync.js");
-    const id = "android-final-2026-assets-raw";
+    const id = cardId;
     const old = structuredClone(seed);
-    old.studyContentVersion = 7;
+    old.studyContentVersion = previousVersion;
     old.cards.find((card) => card.id === id).backText = previous;
     old.progress[id] = "green";
     old.studySectionId = old.sections[8].id;
@@ -272,7 +279,7 @@ test("assets comparison replaces the old gap answer once in saved and cloud sets
       ratings: JSON.stringify(saved.progress) === JSON.stringify(old.progress),
       edited: normalizeState(edited).sets[0].cards.find((card) => card.id === id).backText,
       restored: normalizeState(deleted).sets[0].cards.some((card) => card.id === id) };
-  }, { seed, previous: originals["android-final-2026-assets-raw"].backText });
+  }, { seed, previous: originals[cardId].backText, cardId, previousVersion });
   expect(result).toEqual({ writes: 1, idempotent: true, unchangedCards: true, count: 123, section: true,
     updated: true, ratings: true, edited: "My own assets explanation", restored: false });
 });
